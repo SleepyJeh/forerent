@@ -1,0 +1,20 @@
+@extends ('components.layouts.app')
+
+@section('content')
+<div class=" flex flex-row">
+    <!-- Navigation -->
+    <nav class=" w-0 md:w-60">
+        @include('components.layouts.adminnav')
+    </nav>
+
+    <section class=" flex-1 mt-8 ml-4 min-h-screen">
+        <div class=" w-full h-full pl-12 pr-18 pt-6 rounded-tl-4xl bg-gray-200 flex flex-col gap-4">
+            <div class=" flex flex-col">
+                <span class=" font-extrabold text-2xl text-blue-900">REVENUE</span>
+                <span>View and record property or unit</span>
+            </div>
+            @include('components.layouts.admingreeting')
+        </div>
+    </section>
+</div>
+@endsection
