@@ -34,6 +34,9 @@
                     subtitle="4% higher from last month" />
                 </div>
             </div>
+            <div>
+                
+            </div>
         </div>
     </section>
 </div>
