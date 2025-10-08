@@ -6,6 +6,11 @@
         <meta name="csrf-token" content="{{ csrf_token() }}">
 
         <title>{{ config('app.name', 'Flowbite and Laravel Starter') }}</title>
+        <style>
+            body {
+                font-family: 'AkzidGrtskNext', sans-serif !important;
+            }
+        </style>
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">

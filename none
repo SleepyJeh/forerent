@@ -1,0 +1,1147 @@
+Beds,Baths,Usable Area,Location,Actual_Rent_Price,Predicted_Rent_Price,Absolute_Error,Percentage_Error
+0,1,20.0,"Metro Manila, Mandaluyong, Barangka Ilaya",35000,33800.0,1200.0,3.428571428571429
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,175600.0,2400.0,1.348314606741573
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,1,51.0,"Metro Manila, Mandaluyong, Hulo",30000,30600.0,600.0,2.0
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,69000.0,4000.0,6.153846153846154
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,54.3,"Metro Manila, Taguig, BGC",100000,56000.0,44000.0,44.0
+3,2,89.0,"Metro Manila, Taguig, BGC",135000,100000.0,35000.0,25.925925925925924
+2,2,137.0,"Metro Manila, Taguig, BGC",190000,205000.0,15000.0,7.894736842105263
+2,2,129.0,"Metro Manila, Taguig, BGC",170000,164000.0,6000.0,3.5294117647058822
+2,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,115600.0,5600.0,5.090909090909091
+3,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",200000,104000.0,96000.0,48.0
+3,3,157.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",190000,171000.0,19000.0,10.0
+1,1,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",150000,80400.0,69600.0,46.400000000000006
+3,3,141.0,"Metro Manila, Makati, San Lorenzo",150000,197000.0,47000.0,31.333333333333336
+2,2,101.0,"Metro Manila, Mandaluyong, Hulo",70000,84400.0,14400.0,20.57142857142857
+3,3,179.0,"Metro Manila, Makati, Bel-Air",100000,104000.0,4000.0,4.0
+2,2,125.0,"Metro Manila, Makati, San Lorenzo",130000,131000.0,1000.0,0.7692307692307693
+3,3,192.0,"Metro Manila, Makati, San Lorenzo",210000,261800.0,51800.0,24.666666666666668
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,140400.0,20400.0,17.0
+2,3,105.0,"Metro Manila, Taguig, BGC",155000,132000.0,23000.0,14.838709677419354
+1,1,77.57,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,107000.0,13000.0,10.833333333333334
+1,1,145.0,"Metro Manila, Makati, San Lorenzo",150000,146000.0,4000.0,2.666666666666667
+1,1,32.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",25000,27000.0,2000.0,8.0
+0,1,31.0,"Metro Manila, Makati, San Lorenzo",27000,39400.0,12400.0,45.925925925925924
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,121.0,"Metro Manila, Makati, Guadalupe Viejo",160000,158000.0,2000.0,1.25
+2,2,147.0,"Metro Manila, Makati, San Lorenzo",140000,119000.0,21000.0,15.0
+3,3,300.0,"Metro Manila, Taguig, BGC",280000,294000.0,14000.0,5.0
+3,3,322.18,"Metro Manila, Makati, Bel-Air",140000,158031.4,18031.399999999994,12.879571428571424
+2,3,126.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,142000.0,27000.0,23.47826086956522
+3,4,254.0,"Metro Manila, Makati, San Lorenzo",210000,206000.0,4000.0,1.9047619047619049
+1,2,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,102000.0,8000.0,7.2727272727272725
+1,1,24.8,"Metro Manila, Makati, Ususan",15000,25900.0,10900.0,72.66666666666667
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,69000.0,9000.0,15.0
+1,1,85.0,"Metro Manila, Makati, San Lorenzo",100000,113000.0,13000.0,13.0
+1,1,51.0,"Metro Manila, Taguig, BGC",45000,58000.0,13000.0,28.888888888888886
+2,2,152.4,"Metro Manila, Makati, San Lorenzo",140000,149000.0,9000.0,6.428571428571428
+3,4,330.0,"Metro Manila, Makati, Urdaneta",320000,251000.0,69000.0,21.5625
+1,1,60.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,57000.0,2000.0,3.6363636363636362
+2,0,127.0,"Metro Manila, Makati, San Lorenzo",130000,164000.0,34000.0,26.153846153846157
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,152000.0,32000.0,26.666666666666668
+2,1,53.5,"Metro Manila, Mandaluyong, Malamig",30000,30800.0,800.0,2.666666666666667
+3,3,189.0,"Metro Manila, Makati, San Lorenzo",195000,246000.0,51000.0,26.153846153846157
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",90000,93000.0,3000.0,3.3333333333333335
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,43000.0,3000.0,7.5
+1,1,67.0,"Metro Manila, Taguig, BGC",70000,85000.0,15000.0,21.428571428571427
+2,2,135.0,"Metro Manila, Makati, San Lorenzo",150000,154000.0,4000.0,2.666666666666667
+2,2,116.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",102000,144400.0,42400.0,41.568627450980394
+2,2,76.0,"Metro Manila, Taguig, BGC",85000,93000.0,8000.0,9.411764705882353
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,140400.0,19600.0,12.25
+3,3,171.0,"Metro Manila, Pasig, San Antonio",85000,87000.0,2000.0,2.3529411764705883
+1,2,67.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,74000.0,24000.0,48.0
+2,2,112.0,"Metro Manila, Makati, San Lorenzo",130000,142000.0,12000.0,9.230769230769232
+3,3,200.0,"Metro Manila, Makati, San Lorenzo",250000,210000.0,40000.0,16.0
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,169000.0,9000.0,5.625
+1,1,69.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,70000.0,0.0,0.0
+2,1,108.0,"Metro Manila, Taguig, BGC",150000,150000.0,0.0,0.0
+1,2,55.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,70600.0,10600.0,17.666666666666668
+2,2,102.0,"Metro Manila, Makati, San Lorenzo",100000,150000.0,50000.0,50.0
+1,2,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,102000.0,8000.0,7.2727272727272725
+1,1,43.0,"Metro Manila, Mandaluyong, Highway Hills",35000,28200.0,6800.0,19.428571428571427
+3,3,250.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",250000,250000.0,0.0,0.0
+1,1,30.0,"Metro Manila, Pasig, San Antonio",25000,25480.0,480.0,1.92
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,77.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,93000.0,8000.0,9.411764705882353
+0,1,20.0,"Metro Manila, Pasig, San Antonio",18000,42100.0,24100.0,133.88888888888889
+1,1,91.5,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",101000,101000.0,0.0,0.0
+3,3,189.0,"Metro Manila, Makati, San Lorenzo",260000,246000.0,14000.0,5.384615384615385
+2,3,80.0,"Metro Manila, Taguig, BGC",120000,110000.0,10000.0,8.333333333333332
+2,0,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,134800.0,19800.0,17.217391304347824
+1,1,64.0,"Metro Manila, Taguig, BGC",60000,73600.0,13600.0,22.666666666666664
+2,2,100.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,119000.0,41000.0,25.624999999999996
+3,3,315.0,"Metro Manila, Makati, Guadalupe Viejo",380000,158031.4,221968.6,58.412789473684214
+3,2,115.0,"Metro Manila, Taguig, BGC",130000,111000.0,19000.0,14.615384615384617
+3,3,212.0,"Metro Manila, Taguig, BGC",350000,230000.0,120000.0,34.285714285714285
+3,3,303.0,"Metro Manila, Makati, Bel-Air",400000,154031.4,245968.6,61.49215
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,43000.0,3000.0,7.5
+1,1,100.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,90200.0,5200.0,6.11764705882353
+2,2,90.0,"Metro Manila, Pasig, San Antonio",70000,68800.0,1200.0,1.7142857142857144
+2,2,67.0,"Metro Manila, Taguig, BGC",60000,69000.0,9000.0,15.0
+1,1,43.5,"Metro Manila, Pasig, San Antonio",30000,29800.0,200.0,0.6666666666666667
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,290.0,"Metro Manila, Taguig, BGC",300000,328000.0,28000.0,9.333333333333334
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",125000,144152.8,19152.79999999999,15.32223999999999
+2,2,53.85,"Metro Manila, Pasig, San Antonio",38000,46600.0,8600.0,22.63157894736842
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,120.0,"Metro Manila, Taguig, BGC",200000,165000.0,35000.0,17.5
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,146.0,"Metro Manila, Makati, San Lorenzo",155000,119000.0,36000.0,23.225806451612904
+3,2,90.0,"Metro Manila, Makati, Urdaneta",80000,129000.0,49000.0,61.25000000000001
+2,2,162.0,"Metro Manila, Makati, San Lorenzo",165000,147000.0,18000.0,10.909090909090908
+1,2,82.6,"Metro Manila, Makati, San Lorenzo",70000,71000.0,1000.0,1.4285714285714286
+1,1,32.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,27000.0,8000.0,22.857142857142858
+2,2,141.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,120000.0,0.0,0.0
+2,2,76.5,"Metro Manila, Taguig, BGC",80000,93000.0,13000.0,16.25
+2,2,157.72,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",200300,181720.0,18580.0,9.27608587119321
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,47900.0,7900.0,19.75
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,58.0,"Metro Manila, Taguig, BGC",50000,69000.0,19000.0,38.0
+3,2,81.5,"Metro Manila, Mandaluyong, Highway Hills",55000,54200.0,800.0,1.4545454545454546
+2,2,132.0,"Metro Manila, Makati, San Lorenzo",120000,121100.0,1100.0,0.9166666666666666
+1,1,24.1,"Metro Manila, Mandaluyong, Highway Hills",28000,20600.0,7400.0,26.42857142857143
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",125000,152000.0,27000.0,21.6
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,169000.0,9000.0,5.625
+1,1,45.0,"Metro Manila, Taguig, BGC",45000,44000.0,1000.0,2.2222222222222223
+2,1,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",135000,123000.0,12000.0,8.88888888888889
+1,1,81.0,"Metro Manila, Makati, Rockwell",90000,79200.0,10800.0,12.0
+2,3,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,124000.0,36000.0,22.5
+3,3,95.0,"Metro Manila, Taguig, BGC",100000,116000.0,16000.0,16.0
+5,5,356.0,"Metro Manila, Pasig, San Antonio",160000,341920.0,181920.0,113.7
+3,3,298.0,"Metro Manila, Taguig, BGC",350000,260000.0,90000.0,25.71428571428571
+2,2,136.0,"Metro Manila, Makati, San Lorenzo",165000,152000.0,13000.0,7.878787878787878
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",42000,47900.0,5900.0,14.047619047619047
+2,3,115.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",125000,122000.0,3000.0,2.4
+3,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,104000.0,19000.0,22.35294117647059
+1,1,61.98,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,76000.0,4000.0,5.0
+1,1,36.0,"Metro Manila, Taguig, BGC",34500,36800.0,2300.0,6.666666666666667
+3,3,160.0,"Metro Manila, Makati, San Lorenzo",185000,197000.0,12000.0,6.486486486486487
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,175600.0,2400.0,1.348314606741573
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",102000,140400.0,38400.0,37.64705882352941
+1,1,26.0,"Metro Manila, Mandaluyong, Hulo",25000,27600.0,2600.0,10.4
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+3,3,304.0,"Metro Manila, Makati, Urdaneta",375000,340000.0,35000.0,9.333333333333334
+2,2,77.0,"Metro Manila, Pasig, San Antonio",50000,68600.0,18600.0,37.2
+3,3,114.98,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,82200.0,2200.0,2.75
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,47900.0,7900.0,19.75
+1,1,62.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,76000.0,4000.0,5.0
+2,2,157.0,"Metro Manila, Taguig, BGC",190000,193000.0,3000.0,1.5789473684210527
+2,2,114.0,"Metro Manila, Taguig, BGC",135000,139000.0,4000.0,2.9629629629629632
+0,1,22.12,"Metro Manila, Makati, San Antonio",23000,26800.0,3800.0,16.52173913043478
+3,2,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,130000.0,40000.0,23.52941176470588
+2,1,52.0,"Metro Manila, Makati, San Antonio",60000,50400.0,9600.0,16.0
+0,1,20.0,"Metro Manila, Mandaluyong, Barangka Ilaya",35000,33800.0,1200.0,3.428571428571429
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,69000.0,9000.0,15.0
+1,1,68.0,"Metro Manila, Taguig, BGC",45000,83900.0,38900.0,86.44444444444444
+3,3,135.0,"Metro Manila, Pasig, San Antonio",72000,113000.0,41000.0,56.94444444444444
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",28000,47900.0,19900.0,71.07142857142857
+3,3,290.0,"Metro Manila, Taguig, BGC",220000,328000.0,108000.0,49.09090909090909
+3,3,304.0,"Metro Manila, Makati, Urdaneta",400000,340000.0,60000.0,15.0
+1,1,57.0,"Metro Manila, Makati, Poblacion",65000,56000.0,9000.0,13.846153846153847
+1,1,70.0,"Metro Manila, Mandaluyong, Addition Hills",40000,62000.0,22000.0,55.00000000000001
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+2,2,77.91,"Metro Manila, Taguig, BGC",70000,82000.0,12000.0,17.142857142857142
+1,1,36.0,"Metro Manila, Makati, Carmona",28000,27200.0,800.0,2.857142857142857
+2,2,132.0,"Metro Manila, Makati, San Lorenzo",140000,121100.0,18900.0,13.5
+2,2,138.0,"Metro Manila, Makati, San Lorenzo",180000,138000.0,42000.0,23.333333333333332
+2,2,126.0,"Metro Manila, Makati, San Lorenzo",135000,140000.0,5000.0,3.7037037037037033
+2,2,99.0,"Metro Manila, Makati, Rockwell",120000,125000.0,5000.0,4.166666666666666
+1,1,36.0,"Metro Manila, Pasig, San Antonio",65000,57200.0,7800.0,12.0
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,73.0,"Metro Manila, Mandaluyong, Barangka Ilaya",42000,40600.0,1400.0,3.3333333333333335
+2,2,78.0,"Metro Manila, Mandaluyong, Highway Hills",80000,75200.0,4800.0,6.0
+3,3,127.0,"Metro Manila, Makati, Rockwell",120000,143000.0,23000.0,19.166666666666668
+2,2,115.0,"Metro Manila, Makati, Bel-Air",80000,66000.0,14000.0,17.5
+3,3,150.0,"Metro Manila, Taguig, BGC",165000,175000.0,10000.0,6.0606060606060606
+3,3,290.0,"Metro Manila, Taguig, BGC",500000,328000.0,172000.0,34.4
+1,1,76.0,"Metro Manila, Makati, Bel-Air",50000,54200.0,4200.0,8.4
+0,1,28.0,"Metro Manila, Makati, Poblacion",14000,22800.0,8800.0,62.857142857142854
+3,3,123.0,"Metro Manila, Makati, San Lorenzo",140000,162000.0,22000.0,15.714285714285714
+2,2,81.0,"Metro Manila, Taguig, BGC",95000,116000.0,21000.0,22.105263157894736
+1,0,59.0,"Metro Manila, Makati, San Lorenzo",60000,61000.0,1000.0,1.6666666666666667
+3,0,285.0,"Metro Manila, Makati, Urdaneta",159000,117400.0,41600.0,26.163522012578618
+3,3,167.0,"Metro Manila, Makati, Guadalupe Viejo",200000,183000.0,17000.0,8.5
+1,1,60.0,"Metro Manila, Makati, Guadalupe Viejo",70000,62000.0,8000.0,11.428571428571429
+3,3,189.0,"Metro Manila, Makati, San Lorenzo",210000,246000.0,36000.0,17.142857142857142
+1,1,71.8,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,37600.0,22400.0,37.333333333333336
+2,2,102.0,"Metro Manila, Makati, San Lorenzo",75000,150000.0,75000.0,100.0
+4,4,292.29,"Metro Manila, Pasig, San Antonio",150000,304520.0,154520.0,103.01333333333334
+1,1,59.0,"Metro Manila, Makati, San Lorenzo",65000,76000.0,11000.0,16.923076923076923
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,56.0,"Metro Manila, Taguig, BGC",50000,58000.0,8000.0,16.0
+2,2,135.0,"Metro Manila, Makati, San Lorenzo",135000,154000.0,19000.0,14.074074074074074
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+1,1,40.0,"Metro Manila, Taguig, BGC",35000,42000.0,7000.0,20.0
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,62.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,76000.0,4000.0,5.0
+1,1,145.0,"Metro Manila, Makati, San Lorenzo",155000,146000.0,9000.0,5.806451612903226
+3,3,289.0,"Metro Manila, Taguig, BGC",500000,328000.0,172000.0,34.4
+2,2,114.0,"Metro Manila, Taguig, BGC",140000,139000.0,1000.0,0.7142857142857143
+1,1,24.88,"Metro Manila, Mandaluyong, Highway Hills",23000,22400.0,600.0,2.608695652173913
+2,3,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,142000.0,18000.0,11.25
+3,3,299.0,"Metro Manila, Taguig, BGC",300000,260000.0,40000.0,13.333333333333334
+1,1,80.0,"Metro Manila, Makati, San Lorenzo",110000,78750.0,31250.0,28.40909090909091
+1,1,65.0,"Metro Manila, Makati, Rockwell",75000,78200.0,3200.0,4.266666666666667
+3,4,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",175000,157000.0,18000.0,10.285714285714285
+2,2,105.0,"Metro Manila, Makati, San Lorenzo",110000,104000.0,6000.0,5.454545454545454
+3,3,160.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",148000,170000.0,22000.0,14.864864864864865
+2,1,50.4,"Metro Manila, Mandaluyong, Hulo",26000,30600.0,4600.0,17.692307692307693
+2,2,170.0,"Metro Manila, Makati, Bel-Air",115000,107200.0,7800.0,6.782608695652175
+2,2,110.0,"Metro Manila, Pasig, San Antonio",75000,56000.0,19000.0,25.333333333333336
+3,3,100.1,"Metro Manila, Pasig, San Antonio",66000,60000.0,6000.0,9.090909090909092
+3,3,147.0,"Metro Manila, Makati, San Lorenzo",170000,173000.0,3000.0,1.7647058823529411
+1,2,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,74000.0,34000.0,85.0
+2,2,120.0,"Metro Manila, Makati, San Lorenzo",125000,147000.0,22000.0,17.599999999999998
+1,1,75.0,"Metro Manila, Makati, Bel-Air",63000,54200.0,8800.0,13.968253968253968
+1,1,60.0,"Metro Manila, Taguig, BGC",55000,56600.0,1600.0,2.909090909090909
+2,2,86.0,"Metro Manila, Taguig, BGC",110000,92200.0,17800.0,16.18181818181818
+2,0,137.0,"Metro Manila, Makati, San Lorenzo",155000,118000.0,37000.0,23.870967741935484
+4,6,700.0,"Metro Manila, Mandaluyong, Addition Hills",480000,490000.0,10000.0,2.083333333333333
+3,3,183.0,"Metro Manila, Makati, San Lorenzo",153000,189000.0,36000.0,23.52941176470588
+3,3,291.57,"Metro Manila, Makati, Bel-Air",181000,154031.4,26968.600000000006,14.899779005524866
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",90000,93000.0,3000.0,3.3333333333333335
+1,1,91.5,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",101000,101000.0,0.0,0.0
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,140.0,"Metro Manila, Taguig, BGC",195000,196000.0,1000.0,0.5128205128205128
+2,2,150.0,"Metro Manila, Makati, San Lorenzo",165000,137000.0,28000.0,16.969696969696972
+3,3,158.0,"Metro Manila, Makati, San Lorenzo",180000,195000.0,15000.0,8.333333333333332
+1,1,43.0,"Metro Manila, Mandaluyong, Highway Hills",22000,28200.0,6200.0,28.18181818181818
+2,1,97.0,"Metro Manila, Taguig, BGC",125000,144000.0,19000.0,15.2
+3,4,290.0,"Metro Manila, Taguig, BGC",500000,328300.0,171700.0,34.339999999999996
+2,2,78.15,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,79000.0,14000.0,21.53846153846154
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",38000,43000.0,5000.0,13.157894736842104
+3,3,185.0,"Metro Manila, Makati, San Lorenzo",100000,205000.0,105000.0,105.0
+0,1,20.0,"Metro Manila, Mandaluyong, Barangka Ilaya",12000,33800.0,21800.0,181.66666666666666
+1,1,76.0,"Metro Manila, Makati, San Lorenzo",90000,101000.0,11000.0,12.222222222222221
+2,1,160.0,"Metro Manila, Makati, Bel-Air",155000,123000.0,32000.0,20.64516129032258
+0,1,28.0,"Metro Manila, Pasig, San Antonio",57000,42100.0,14900.0,26.14035087719298
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,38.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,45000.0,10000.0,28.57142857142857
+2,2,143.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",175000,134000.0,41000.0,23.42857142857143
+2,1,74.0,"Metro Manila, Taguig, BGC",75000,78000.0,3000.0,4.0
+3,3,300.0,"Metro Manila, Mandaluyong, Addition Hills",170000,340000.0,170000.0,100.0
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",59999,66999.8,7000.800000000003,11.668194469907837
+3,0,176.0,"Metro Manila, Makati, Bel-Air",110000,230000.0,120000.0,109.09090909090908
+3,3,194.0,"Metro Manila, Makati, Guadalupe Viejo",220000,177000.0,43000.0,19.545454545454547
+1,1,75.0,"Metro Manila, Taguig, BGC",85000,87200.0,2200.0,2.588235294117647
+2,3,72.0,"Metro Manila, Pasig, San Antonio",70000,70000.0,0.0,0.0
+2,2,125.0,"Metro Manila, Makati, San Lorenzo",135000,131000.0,4000.0,2.9629629629629632
+0,1,28.0,"Metro Manila, Pasig, San Antonio",55000,42100.0,12900.0,23.454545454545457
+1,1,80.0,"Metro Manila, Makati, Rockwell",80000,79200.0,800.0,1.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,37.0,"Metro Manila, Taguig, BGC",43000,43000.0,0.0,0.0
+2,1,103.2,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",61000,107400.0,46400.0,76.0655737704918
+1,1,67.0,"Metro Manila, Makati, San Lorenzo",85000,86000.0,1000.0,1.1764705882352942
+2,2,134.0,"Metro Manila, Makati, San Lorenzo",120000,166000.0,46000.0,38.333333333333336
+2,2,86.0,"Metro Manila, Pasig, San Antonio",65000,71600.0,6600.0,10.153846153846153
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",42000,47900.0,5900.0,14.047619047619047
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",128000,160000.0,32000.0,25.0
+3,3,170.0,"Metro Manila, Makati, San Lorenzo",220000,204000.0,16000.0,7.2727272727272725
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,49.0,"Metro Manila, Taguig, BGC",60000,55000.0,5000.0,8.333333333333332
+2,3,137.0,"Metro Manila, Makati, San Lorenzo",160000,135000.0,25000.0,15.625
+3,3,307.0,"Metro Manila, Taguig, BGC",265000,251000.0,14000.0,5.283018867924529
+2,2,115.0,"Metro Manila, Makati, Rockwell",130000,122000.0,8000.0,6.153846153846154
+2,2,250.32,"Metro Manila, Taguig, BGC",430000,265000.0,165000.0,38.372093023255815
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,140400.0,19600.0,12.25
+2,2,80.0,"Metro Manila, Taguig, BGC",85000,86000.0,1000.0,1.1764705882352942
+1,1,43.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",30000,24200.0,5800.0,19.333333333333332
+2,2,140.0,"Metro Manila, Makati, San Lorenzo",65000,125000.0,60000.0,92.3076923076923
+1,2,82.6,"Metro Manila, Makati, San Lorenzo",70000,71000.0,1000.0,1.4285714285714286
+2,1,40.0,"Metro Manila, Mandaluyong, Barangka Ilaya",27000,40200.0,13200.0,48.888888888888886
+1,1,38.5,"Metro Manila, Mandaluyong, Barangka Ilaya",35000,30600.0,4400.0,12.571428571428573
+1,1,45.0,"Metro Manila, Taguig, BGC",45000,44000.0,1000.0,2.2222222222222223
+1,1,24.0,"Metro Manila, Makati, Valenzuela",14000,18400.0,4400.0,31.428571428571427
+2,2,150.0,"Metro Manila, Makati, Bel-Air",80000,127000.0,47000.0,58.75
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+1,1,29.0,"Metro Manila, Mandaluyong, Barangka Ilaya",20000,20400.0,400.0,2.0
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,66999.8,1999.800000000003,3.076615384615389
+1,1,77.5,"Metro Manila, Taguig, BGC",95000,88200.0,6800.0,7.157894736842104
+2,2,81.0,"Metro Manila, Taguig, BGC",115000,116000.0,1000.0,0.8695652173913043
+3,3,190.0,"Metro Manila, Makati, San Lorenzo",240000,219800.0,20200.0,8.416666666666666
+1,1,24.1,"Metro Manila, Pasig, San Antonio",20000,30900.0,10900.0,54.50000000000001
+3,1,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,152000.0,26000.0,14.606741573033707
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,57.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,57000.0,2000.0,3.6363636363636362
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,78.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,79000.0,6000.0,7.0588235294117645
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,1,57.0,"Metro Manila, Makati, Pio Del Pilar",37000,50400.0,13400.0,36.21621621621622
+3,3,128.0,"Metro Manila, Makati, Bel-Air",160000,119000.0,41000.0,25.624999999999996
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,78.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",90000,79000.0,11000.0,12.222222222222221
+2,2,162.0,"Metro Manila, Makati, San Lorenzo",150000,147000.0,3000.0,2.0
+2,2,139.0,"Metro Manila, Makati, San Lorenzo",160000,140000.0,20000.0,12.5
+3,4,157.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,157000.0,13000.0,7.647058823529412
+1,1,80.0,"Metro Manila, Makati, San Lorenzo",95000,78750.0,16250.0,17.105263157894736
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,90.0,"Metro Manila, Makati, San Lorenzo",150000,100000.0,50000.0,33.33333333333333
+2,1,50.0,"Metro Manila, Mandaluyong, Addition Hills",24000,36800.0,12800.0,53.333333333333336
+1,1,24.0,"Metro Manila, Mandaluyong, Highway Hills",22000,19600.0,2400.0,10.909090909090908
+2,1,61.0,"Metro Manila, Mandaluyong, Malamig",38000,33400.0,4600.0,12.105263157894736
+2,3,133.0,"Metro Manila, Makati, San Lorenzo",150000,122000.0,28000.0,18.666666666666668
+2,0,70.0,"Metro Manila, Makati, Rockwell",80000,127000.0,47000.0,58.75
+2,2,78.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",90000,79000.0,11000.0,12.222222222222221
+3,4,290.0,"Metro Manila, Taguig, BGC",230000,328300.0,98300.0,42.73913043478261
+2,1,96.0,"Metro Manila, Taguig, BGC",135000,144000.0,9000.0,6.666666666666667
+3,3,157.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",165000,171000.0,6000.0,3.6363636363636362
+4,4,120.0,"Metro Manila, Mandaluyong, Addition Hills",50000,144000.0,94000.0,188.0
+2,2,79.0,"Metro Manila, Taguig, BGC",100000,99000.0,1000.0,1.0
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",27000,26600.0,400.0,1.4814814814814816
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",38000,43000.0,5000.0,13.157894736842104
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,171500.0,11500.0,7.187499999999999
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,43000.0,7000.0,14.000000000000002
+1,2,78.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",150000,130000.0,20000.0,13.333333333333334
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,169000.0,9000.0,5.625
+1,1,39.0,"Metro Manila, Taguig, BGC",45000,44000.0,1000.0,2.2222222222222223
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+0,1,37.0,"Metro Manila, Taguig, BGC",45000,37000.0,8000.0,17.77777777777778
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",38000,47900.0,9900.0,26.052631578947366
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,152000.0,77000.0,102.66666666666666
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,140400.0,10400.0,8.0
+2,1,54.0,"Metro Manila, Mandaluyong, Malamig",28000,30800.0,2800.0,10.0
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,69000.0,4000.0,6.153846153846154
+3,2,76.0,"Metro Manila, Mandaluyong, Highway Hills",60000,55200.0,4800.0,8.0
+2,2,128.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,5,188.0,"Metro Manila, Makati, San Lorenzo",240000,199000.0,41000.0,17.083333333333332
+2,2,250.32,"Metro Manila, Taguig, BGC",430000,265000.0,165000.0,38.372093023255815
+2,2,132.0,"Metro Manila, Makati, San Lorenzo",125000,121100.0,3900.0,3.1199999999999997
+3,2,157.72,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",200000,116000.0,84000.0,42.0
+1,1,67.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,62200.0,12800.0,17.066666666666666
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,4,292.0,"Metro Manila, Pasig, San Antonio",175000,263300.0,88300.0,50.457142857142856
+0,1,23.0,"Metro Manila, Makati, Bangkal",18000,40000.0,22000.0,122.22222222222223
+1,2,55.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,70600.0,10600.0,17.666666666666668
+3,3,135.0,"Metro Manila, Makati, Bel-Air",145000,119000.0,26000.0,17.93103448275862
+3,4,254.0,"Metro Manila, Makati, San Lorenzo",210000,206000.0,4000.0,1.9047619047619049
+1,1,26.51,"Metro Manila, Makati, Pio Del Pilar",23000,23000.0,0.0,0.0
+1,1,67.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,62200.0,7800.0,11.142857142857142
+3,3,108.0,"Metro Manila, Mandaluyong, Barangka Ilaya",50000,123000.0,73000.0,146.0
+3,3,198.0,"Metro Manila, Makati, San Lorenzo",195000,206000.0,11000.0,5.641025641025641
+2,2,92.0,"Metro Manila, Mandaluyong, Plainview",45000,42000.0,3000.0,6.666666666666667
+1,1,26.4,"Metro Manila, Mandaluyong, Hulo",18000,25600.0,7600.0,42.22222222222222
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",165000,160000.0,5000.0,3.0303030303030303
+2,2,115.0,"Metro Manila, Makati, Rockwell",100000,122000.0,22000.0,22.0
+0,2,60.0,"Metro Manila, Taguig, BGC",54000,67600.0,13600.0,25.185185185185183
+1,1,65.0,"Metro Manila, Taguig, BGC",75000,91000.0,16000.0,21.333333333333336
+1,1,61.98,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,76000.0,4000.0,5.0
+1,1,60.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,57000.0,2000.0,3.6363636363636362
+1,1,37.0,"Metro Manila, Pasig, San Antonio",25000,34886.2,9886.199999999997,39.54479999999999
+2,2,135.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,140000.0,20000.0,16.666666666666664
+1,1,43.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",30000,24200.0,5800.0,19.333333333333332
+1,1,29.0,"Metro Manila, Mandaluyong, Buayang Bato",24000,22200.0,1800.0,7.5
+2,2,100.0,"Metro Manila, Taguig, BGC",95000,114400.0,19400.0,20.42105263157895
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,66999.8,3000.199999999997,4.285999999999996
+2,2,155.0,"Metro Manila, Makati, Bel-Air",80000,78000.0,2000.0,2.5
+1,1,33.0,"Metro Manila, Makati, Bel-Air",30000,29200.0,800.0,2.666666666666667
+2,2,250.0,"Metro Manila, Taguig, BGC",450000,265000.0,185000.0,41.11111111111111
+2,3,72.0,"Metro Manila, Pasig, San Antonio",70000,70000.0,0.0,0.0
+2,2,80.0,"Metro Manila, Mandaluyong, Barangka Ilaya",45000,40600.0,4400.0,9.777777777777779
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,290.0,"Metro Manila, Taguig, BGC",500000,328000.0,172000.0,34.4
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",100000,93000.0,7000.0,7.000000000000001
+3,3,290.0,"Metro Manila, Taguig, BGC",187000,328000.0,141000.0,75.40106951871658
+2,2,112.0,"Metro Manila, Makati, San Lorenzo",150000,142000.0,8000.0,5.333333333333334
+3,4,235.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",250000,231460.0,18540.0,7.416
+3,3,200.0,"Metro Manila, Makati, San Lorenzo",240000,210000.0,30000.0,12.5
+2,0,103.0,"Metro Manila, Makati, San Lorenzo",200000,148000.0,52000.0,26.0
+1,1,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,91000.0,16000.0,21.333333333333336
+2,2,150.0,"Metro Manila, Makati, San Lorenzo",170000,137000.0,33000.0,19.411764705882355
+2,3,141.0,"Metro Manila, Makati, San Lorenzo",175000,139000.0,36000.0,20.57142857142857
+3,3,114.0,"Metro Manila, Mandaluyong, Barangka Ilaya",75000,123000.0,48000.0,64.0
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",155000,144152.8,10847.200000000012,6.998193548387105
+1,1,30.0,"Metro Manila, Mandaluyong, Hulo",25000,23600.0,1400.0,5.6000000000000005
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,140400.0,10400.0,8.0
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",27000,26600.0,400.0,1.4814814814814816
+1,1,90.0,"Metro Manila, Makati, San Lorenzo",60000,103000.0,43000.0,71.66666666666667
+1,1,67.0,"Metro Manila, Makati, Bel-Air",67000,41000.0,26000.0,38.80597014925373
+3,3,179.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,122000.0,57000.0,87.6923076923077
+2,2,90.0,"Metro Manila, Mandaluyong, Barangka Ilaya",40000,66600.0,26600.0,66.5
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,152000.0,42000.0,38.18181818181819
+2,2,58.0,"Metro Manila, Mandaluyong, Highway Hills",40000,45000.0,5000.0,12.5
+1,1,30.0,"Metro Manila, Makati, Bel-Air",25000,28400.0,3400.0,13.600000000000001
+1,1,67.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,62200.0,7800.0,11.142857142857142
+2,2,70.0,"Metro Manila, Mandaluyong, Pleasant Hills",25000,48000.0,23000.0,92.0
+3,3,157.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",150000,171000.0,21000.0,14.000000000000002
+2,3,169.0,"Metro Manila, Makati, Urdaneta",125000,166000.0,41000.0,32.800000000000004
+0,1,29.0,"Metro Manila, Makati, Guadalupe Viejo",40000,40000.0,0.0,0.0
+2,2,150.0,"Metro Manila, Makati, San Lorenzo",100000,137000.0,37000.0,37.0
+2,2,80.3,"Metro Manila, Taguig, BGC",65000,79400.0,14400.0,22.153846153846153
+1,1,32.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",25000,27000.0,2000.0,8.0
+1,1,23.0,"Metro Manila, Mandaluyong, Plainview",17000,24000.0,7000.0,41.17647058823529
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,23.84,"Metro Manila, Makati, Bel-Air",20000,31200.0,11200.0,56.00000000000001
+1,1,68.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,70000.0,10000.0,12.5
+2,1,60.0,"Metro Manila, Mandaluyong, Highway Hills",30000,31900.0,1900.0,6.333333333333334
+2,2,110.0,"Metro Manila, Taguig, BGC",110000,117000.0,7000.0,6.363636363636363
+1,1,65.0,"Metro Manila, Makati, San Lorenzo",95000,91000.0,4000.0,4.2105263157894735
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",140000,96450.0,43550.0,31.107142857142854
+2,2,69.0,"Metro Manila, Mandaluyong, Addition Hills",40000,37200.0,2800.0,7.000000000000001
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,116.0,"Metro Manila, Makati, San Lorenzo",190000,159000.0,31000.0,16.315789473684212
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,96450.0,21450.0,28.599999999999998
+2,1,60.0,"Metro Manila, Mandaluyong, Hulo",35000,34800.0,200.0,0.5714285714285714
+1,1,55.0,"Metro Manila, Makati, San Lorenzo",60000,70000.0,10000.0,16.666666666666664
+3,3,158.0,"Metro Manila, Makati, San Lorenzo",160000,195000.0,35000.0,21.875
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,158.0,"Metro Manila, Makati, San Lorenzo",160000,195000.0,35000.0,21.875
+2,2,151.23,"Metro Manila, Pasig, San Antonio",110000,125400.0,15400.0,14.000000000000002
+2,2,50.0,"Metro Manila, Mandaluyong, Highway Hills",35000,40200.0,5200.0,14.857142857142858
+1,1,64.0,"Metro Manila, Taguig, BGC",70000,73600.0,3600.0,5.142857142857142
+2,2,94.16,"Metro Manila, Makati, Bel-Air",85000,93000.0,8000.0,9.411764705882353
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+4,5,154.0,"Metro Manila, Makati, La Paz",100000,132000.0,32000.0,32.0
+5,7,538.0,"Metro Manila, Taguig, BGC",650000,440000.0,210000.0,32.30769230769231
+3,3,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,112000.0,18000.0,13.846153846153847
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,3,80.0,"Metro Manila, Taguig, BGC",120000,110000.0,10000.0,8.333333333333332
+1,1,38.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,45000.0,10000.0,28.57142857142857
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,150.0,"Metro Manila, Makati, San Lorenzo",160000,137000.0,23000.0,14.374999999999998
+2,2,142.0,"Metro Manila, Makati, Guadalupe Viejo",160000,158000.0,2000.0,1.25
+3,3,268.0,"Metro Manila, Makati, Bel-Air",90000,171400.0,81400.0,90.44444444444444
+2,2,125.0,"Metro Manila, Makati, San Lorenzo",140000,131000.0,9000.0,6.428571428571428
+2,2,48.2,"Metro Manila, Pasig, San Antonio",30000,41000.0,11000.0,36.666666666666664
+1,1,33.0,"Metro Manila, Makati, Bel-Air",30000,29200.0,800.0,2.666666666666667
+3,3,157.0,"Metro Manila, Taguig, BGC",180000,175000.0,5000.0,2.7777777777777777
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,43000.0,7000.0,14.000000000000002
+2,2,107.0,"Metro Manila, Makati, San Lorenzo",130000,102000.0,28000.0,21.53846153846154
+3,4,115.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,85000.0,0.0,0.0
+1,1,93.0,"Metro Manila, Makati, Bel-Air",80000,54200.0,25800.0,32.25
+1,1,21.0,"Metro Manila, Mandaluyong, Barangka Ilaya",15000,18000.0,3000.0,20.0
+2,2,127.0,"Metro Manila, Taguig, BGC",150000,156000.0,6000.0,4.0
+1,1,41.5,"Metro Manila, Pasig, San Antonio",28000,29800.0,1800.0,6.428571428571428
+3,3,140.0,"Metro Manila, Mandaluyong, Plainview",80000,102800.0,22800.0,28.499999999999996
+2,1,75.0,"Metro Manila, Mandaluyong, Plainview",40000,33400.0,6600.0,16.5
+2,1,107.0,"Metro Manila, Mandaluyong, Addition Hills",118000,36540.0,81460.0,69.03389830508475
+3,3,300.0,"Metro Manila, Makati, Bel-Air",150000,154031.4,4031.399999999994,2.687599999999996
+3,3,290.0,"Metro Manila, Taguig, BGC",240000,328000.0,88000.0,36.666666666666664
+3,3,211.0,"Metro Manila, Makati, San Lorenzo",230000,247000.0,17000.0,7.391304347826087
+3,1,89.0,"Metro Manila, Taguig, BGC",120000,118000.0,2000.0,1.6666666666666667
+2,2,162.0,"Metro Manila, Makati, San Lorenzo",170000,147000.0,23000.0,13.529411764705882
+2,2,116.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",140000,144400.0,4400.0,3.1428571428571432
+1,1,32.0,"Metro Manila, Mandaluyong, Highway Hills",27000,29600.0,2600.0,9.62962962962963
+1,1,27.74,"Metro Manila, Mandaluyong, Barangka Ilaya",22000,18800.0,3200.0,14.545454545454545
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",98000,87600.0,10400.0,10.612244897959183
+1,1,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",52000,82000.0,30000.0,57.692307692307686
+2,2,99.0,"Metro Manila, Taguig, BGC",100000,136000.0,36000.0,36.0
+2,2,136.0,"Metro Manila, Makati, San Lorenzo",150000,152000.0,2000.0,1.3333333333333335
+3,3,170.0,"Metro Manila, Makati, San Lorenzo",200000,204000.0,4000.0,2.0
+2,2,130.0,"Metro Manila, Makati, San Lorenzo",130000,123000.0,7000.0,5.384615384615385
+2,2,103.0,"Metro Manila, Makati, Rockwell",140000,112000.0,28000.0,20.0
+2,3,137.0,"Metro Manila, Makati, San Lorenzo",150000,135000.0,15000.0,10.0
+1,1,37.0,"Metro Manila, Pasig, San Antonio",38000,34886.2,3113.800000000003,8.194210526315796
+2,2,120.0,"Metro Manila, Makati, San Lorenzo",135000,147000.0,12000.0,8.88888888888889
+4,3,132.0,"Metro Manila, Pasig, San Antonio",120000,110600.0,9400.0,7.833333333333334
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",42000,47900.0,5900.0,14.047619047619047
+3,3,157.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",165000,171000.0,6000.0,3.6363636363636362
+2,1,56.0,"Metro Manila, Mandaluyong, Buayang Bato",35000,33400.0,1600.0,4.571428571428571
+2,1,60.0,"Metro Manila, Mandaluyong, Hulo",30000,34800.0,4800.0,16.0
+2,3,97.0,"Metro Manila, Pasig, San Antonio",160000,118000.0,42000.0,26.25
+0,1,28.0,"Metro Manila, Pasig, San Antonio",58000,42100.0,15900.0,27.413793103448274
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,175600.0,2400.0,1.348314606741573
+2,2,90.0,"Metro Manila, Taguig, BGC",90000,105000.0,15000.0,16.666666666666664
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",27000,26600.0,400.0,1.4814814814814816
+3,3,192.0,"Metro Manila, Makati, San Lorenzo",310000,261800.0,48200.0,15.548387096774194
+1,1,70.0,"Metro Manila, Makati, San Lorenzo",105000,105000.0,0.0,0.0
+1,1,78.0,"Metro Manila, Makati, San Lorenzo",90000,97000.0,7000.0,7.777777777777778
+1,1,32.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,27000.0,8000.0,22.857142857142858
+2,2,135.0,"Metro Manila, Makati, Rockwell",180000,141000.0,39000.0,21.666666666666668
+2,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",68000,115600.0,47600.0,70.0
+2,3,169.0,"Metro Manila, Makati, Urdaneta",125000,166000.0,41000.0,32.800000000000004
+2,2,95.0,"Metro Manila, Makati, Rockwell",110000,115000.0,5000.0,4.545454545454546
+2,2,141.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,120000.0,0.0,0.0
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,43000.0,7000.0,14.000000000000002
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,1,52.0,"Metro Manila, Makati, San Antonio",65000,50400.0,14600.0,22.46153846153846
+1,1,38.5,"Metro Manila, Mandaluyong, Buayang Bato",23000,26000.0,3000.0,13.043478260869565
+3,3,290.0,"Metro Manila, Taguig, BGC",230000,328000.0,98000.0,42.608695652173914
+1,1,54.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,54600.0,5400.0,9.0
+2,2,50.0,"Metro Manila, Mandaluyong, Hulo",70000,38600.0,31400.0,44.857142857142854
+2,2,157.72,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",200300,181720.0,18580.0,9.27608587119321
+1,1,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",86000,91000.0,5000.0,5.813953488372093
+1,1,64.0,"Metro Manila, Taguig, BGC",65000,73600.0,8600.0,13.230769230769232
+1,1,51.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,54000.0,4000.0,8.0
+2,2,140.0,"Metro Manila, Taguig, BGC",180000,196000.0,16000.0,8.88888888888889
+1,1,50.5,"Metro Manila, Taguig, BGC",85000,58000.0,27000.0,31.76470588235294
+1,1,45.0,"Metro Manila, Taguig, BGC",45000,44000.0,1000.0,2.2222222222222223
+3,2,267.0,"Metro Manila, Makati, Bel-Air",200000,154000.0,46000.0,23.0
+2,3,127.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,144000.0,14000.0,10.76923076923077
+3,3,230.0,"Metro Manila, Taguig, BGC",211000,224000.0,13000.0,6.161137440758294
+2,2,120.0,"Metro Manila, Makati, Rockwell",140000,129000.0,11000.0,7.857142857142857
+2,2,132.0,"Metro Manila, Makati, San Lorenzo",130000,121100.0,8900.0,6.846153846153847
+1,1,63.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",95484,79096.8,16387.199999999997,17.162247078044487
+1,1,36.0,"Metro Manila, Taguig, BGC",2600,36800.0,34200.0,1315.3846153846152
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,56.0,"Metro Manila, Taguig, BGC",50000,58000.0,8000.0,16.0
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+2,2,143.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",175000,134000.0,41000.0,23.42857142857143
+3,3,264.0,"Metro Manila, Taguig, BGC",280000,328000.0,48000.0,17.142857142857142
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,69000.0,1000.0,1.4285714285714286
+2,2,127.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",102000,160000.0,58000.0,56.86274509803921
+0,1,28.0,"Metro Manila, Makati, San Antonio",28000,26800.0,1200.0,4.285714285714286
+2,0,130.0,"Metro Manila, Taguig, BGC",160000,120000.0,40000.0,25.0
+3,0,21.0,"Metro Manila, Makati, Bel-Air",290000,187400.0,102600.0,35.37931034482759
+2,2,116.0,"Metro Manila, Makati, San Lorenzo",170000,159000.0,11000.0,6.470588235294119
+3,3,290.0,"Metro Manila, Makati, San Lorenzo",187000,196000.0,9000.0,4.81283422459893
+2,3,156.0,"Metro Manila, Taguig, BGC",150000,184000.0,34000.0,22.666666666666664
+1,1,37.0,"Metro Manila, Taguig, BGC",45000,43000.0,2000.0,4.444444444444445
+3,3,285.0,"Metro Manila, Makati, Urdaneta",150000,199000.0,49000.0,32.666666666666664
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,49.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,36800.0,3200.0,8.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,160000.0,45000.0,39.130434782608695
+1,1,71.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,65000.0,0.0,0.0
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,152000.0,77000.0,102.66666666666666
+1,1,40.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,34000.0,1000.0,2.857142857142857
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,37.0,"Metro Manila, Pasig, San Antonio",30000,34886.2,4886.199999999997,16.287333333333322
+2,2,70.98,"Metro Manila, Mandaluyong, Plainview",35000,42000.0,7000.0,20.0
+1,1,71.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,65000.0,5000.0,7.142857142857142
+3,0,123.0,"Metro Manila, Taguig, BGC",180000,111800.0,68200.0,37.888888888888886
+2,2,132.0,"Metro Manila, Makati, San Lorenzo",120000,121100.0,1100.0,0.9166666666666666
+3,2,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,130000.0,30000.0,18.75
+1,1,75.0,"Metro Manila, Makati, Urdaneta",75000,70900.0,4100.0,5.466666666666667
+2,0,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,134800.0,4800.0,3.6923076923076925
+1,1,61.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,57000.0,3000.0,5.0
+3,3,160.0,"Metro Manila, Makati, San Lorenzo",190000,197000.0,7000.0,3.684210526315789
+3,3,290.0,"Metro Manila, Taguig, BGC",212500,328000.0,115500.0,54.352941176470594
+2,2,106.0,"Metro Manila, Makati, Rockwell",110000,112000.0,2000.0,1.8181818181818181
+1,1,67.0,"Metro Manila, Makati, Bel-Air",67000,41000.0,26000.0,38.80597014925373
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",130000,144152.8,14152.799999999988,10.886769230769222
+3,3,130.0,"Metro Manila, Pasig, San Antonio",138000,110000.0,28000.0,20.28985507246377
+1,1,70.0,"Metro Manila, Taguig, BGC",105000,75800.0,29200.0,27.80952380952381
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,24.0,"Metro Manila, Mandaluyong, Highway Hills",20000,19600.0,400.0,2.0
+1,1,55.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",38000,56600.0,18600.0,48.94736842105264
+2,3,114.0,"Metro Manila, Taguig, BGC",140000,131000.0,9000.0,6.428571428571428
+2,2,89.0,"Metro Manila, Makati, Guadalupe Viejo",120000,124000.0,4000.0,3.3333333333333335
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,66999.8,3000.199999999997,4.285999999999996
+3,4,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,157000.0,3000.0,1.875
+1,1,37.2,"Metro Manila, Makati, Bel-Air",40000,31200.0,8800.0,22.0
+3,3,148.0,"Metro Manila, Makati, San Lorenzo",200000,173000.0,27000.0,13.5
+2,2,137.0,"Metro Manila, Makati, San Lorenzo",200000,144000.0,56000.0,28.000000000000004
+2,2,90.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,88450.0,33450.0,60.81818181818181
+1,1,65.0,"Metro Manila, Taguig, BGC",75000,91000.0,16000.0,21.333333333333336
+2,1,45.0,"Metro Manila, Mandaluyong, Barangka Ilaya",25000,40200.0,15200.0,60.8
+1,1,48.0,"Metro Manila, Taguig, BGC",40000,50000.0,10000.0,25.0
+2,1,40.0,"Metro Manila, Mandaluyong, Barangka Ilaya",28000,40200.0,12200.0,43.57142857142857
+2,2,87.0,"Metro Manila, Taguig, BGC",95000,92200.0,2800.0,2.9473684210526314
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,175600.0,2400.0,1.348314606741573
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",125000,144152.8,19152.79999999999,15.32223999999999
+4,4,432.05,"Metro Manila, Pasig, San Antonio",250000,313920.0,63920.0,25.568
+1,1,76.0,"Metro Manila, Makati, San Lorenzo",120000,101000.0,19000.0,15.833333333333332
+2,2,80.21,"Metro Manila, Taguig, BGC",80000,80000.0,0.0,0.0
+1,1,49.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",28000,36800.0,8800.0,31.428571428571427
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,69000.0,14000.0,25.454545454545453
+1,1,42.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",21000,26800.0,5800.0,27.61904761904762
+1,1,55.0,"Metro Manila, Makati, San Lorenzo",50000,70000.0,20000.0,40.0
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",140000,96450.0,43550.0,31.107142857142854
+3,2,138.0,"Metro Manila, Pasig, San Antonio",75000,86000.0,11000.0,14.666666666666666
+2,2,103.0,"Metro Manila, Pasig, San Antonio",63000,64600.0,1600.0,2.5396825396825395
+2,3,72.0,"Metro Manila, Pasig, San Antonio",70000,70000.0,0.0,0.0
+4,4,100.0,"Metro Manila, Mandaluyong, Hulo",70000,111600.0,41600.0,59.42857142857143
+2,1,30.0,"Metro Manila, Mandaluyong, Barangka Ilaya",25000,40200.0,15200.0,60.8
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,87600.0,2600.0,3.058823529411765
+1,1,34.0,"Metro Manila, Mandaluyong, Highway Hills",28000,28000.0,0.0,0.0
+1,1,48.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,60200.0,200.0,0.33333333333333337
+3,3,138.0,"Metro Manila, Taguig, BGC",210000,156000.0,54000.0,25.71428571428571
+3,3,158.0,"Metro Manila, Makati, San Lorenzo",170000,195000.0,25000.0,14.705882352941178
+2,2,136.0,"Metro Manila, Taguig, BGC",200000,197000.0,3000.0,1.5
+1,1,64.0,"Metro Manila, Taguig, BGC",75000,73600.0,1400.0,1.866666666666667
+2,2,80.0,"Metro Manila, Makati, Rockwell",85000,115000.0,30000.0,35.294117647058826
+2,3,126.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,142000.0,27000.0,23.47826086956522
+1,1,48.0,"Metro Manila, Makati, Bel-Air",35000,36200.0,1200.0,3.428571428571429
+3,4,248.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",157300,231460.0,74160.0,47.145581691036234
+3,2,330.0,"Metro Manila, Makati, Urdaneta",250000,340000.0,90000.0,36.0
+1,1,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,80400.0,20400.0,34.0
+1,1,32.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",25000,27000.0,2000.0,8.0
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",85000,93000.0,8000.0,9.411764705882353
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,100.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,90200.0,5200.0,6.11764705882353
+1,1,64.0,"Metro Manila, Taguig, BGC",75000,73600.0,1400.0,1.866666666666667
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,2,75.0,"Metro Manila, Makati, San Lorenzo",98000,104000.0,6000.0,6.122448979591836
+3,3,175.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,155000.0,25000.0,19.230769230769234
+3,2,100.0,"Metro Manila, Pasig, San Antonio",55000,81400.0,26400.0,48.0
+3,0,94.0,"Metro Manila, Taguig, BGC",100000,111800.0,11800.0,11.799999999999999
+1,1,31.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",20000,26000.0,6000.0,30.0
+1,1,37.0,"Metro Manila, Taguig, BGC",35000,43000.0,8000.0,22.857142857142858
+1,1,24.1,"Metro Manila, Pasig, San Antonio",19000,30900.0,11900.0,62.63157894736842
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",160000,144152.8,15847.200000000012,9.904500000000008
+2,3,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,142000.0,18000.0,11.25
+2,2,96.53,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",150000,104000.0,46000.0,30.666666666666664
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,25.0,"Metro Manila, Makati, Poblacion",25000,26000.0,1000.0,4.0
+2,2,90.0,"Metro Manila, Taguig, BGC",120000,105000.0,15000.0,12.5
+3,2,267.0,"Metro Manila, Taguig, BGC",460000,210000.0,250000.0,54.347826086956516
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,105.0,"Metro Manila, Taguig, BGC",95000,120000.0,25000.0,26.31578947368421
+1,1,29.0,"Metro Manila, Mandaluyong, Highway Hills",21000,26600.0,5600.0,26.666666666666668
+1,1,57.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,57000.0,3000.0,5.0
+1,1,76.0,"Metro Manila, Makati, Bel-Air",55000,54200.0,800.0,1.4545454545454546
+2,3,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,142000.0,12000.0,9.230769230769232
+2,2,78.5,"Metro Manila, Taguig, BGC",85000,82000.0,3000.0,3.5294117647058822
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,78.0,"Metro Manila, Mandaluyong, Barangka Ilaya",30000,40600.0,10600.0,35.333333333333336
+2,2,87.0,"Metro Manila, Taguig, BGC",95000,92200.0,2800.0,2.9473684210526314
+1,1,25.0,"Metro Manila, Pasig, San Antonio",25000,30900.0,5900.0,23.599999999999998
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,187.0,"Metro Manila, Makati, San Lorenzo",200000,181000.0,19000.0,9.5
+1,0,67.66,"Metro Manila, Makati, San Lorenzo",42000,74000.0,32000.0,76.19047619047619
+2,3,149.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,163000.0,118000.0,262.22222222222223
+1,1,24.0,"Metro Manila, Mandaluyong, Hulo",18000,21900.0,3900.0,21.666666666666668
+1,1,79.0,"Metro Manila, Makati, San Lorenzo",115000,78750.0,36250.0,31.521739130434785
+3,2,402.0,"Metro Manila, Taguig, BGC",500000,220000.0,280000.0,56.00000000000001
+2,3,157.0,"Metro Manila, Makati, San Lorenzo",180000,166000.0,14000.0,7.777777777777778
+2,2,81.0,"Metro Manila, Taguig, BGC",115000,116000.0,1000.0,0.8695652173913043
+1,1,50.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",32000,60400.0,28400.0,88.75
+3,2,171.0,"Metro Manila, Mandaluyong, Addition Hills",60000,73000.0,13000.0,21.666666666666668
+3,4,298.0,"Metro Manila, Taguig, BGC",230000,234000.0,4000.0,1.7391304347826086
+1,1,70.0,"Metro Manila, Makati, San Lorenzo",90000,105000.0,15000.0,16.666666666666664
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,275.26,"Metro Manila, Pasig, San Antonio",110000,258000.0,148000.0,134.54545454545453
+1,1,27.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",25000,22200.0,2800.0,11.200000000000001
+1,1,35.0,"Metro Manila, Mandaluyong, Addition Hills",23000,26200.0,3200.0,13.91304347826087
+1,1,50.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",90000,60400.0,29600.0,32.88888888888889
+2,2,73.55,"Metro Manila, Mandaluyong, Barangka Ilaya",40000,40600.0,600.0,1.5
+2,2,100.0,"Metro Manila, Taguig, BGC",120000,114400.0,5600.0,4.666666666666667
+1,1,75.0,"Metro Manila, Makati, San Lorenzo",90000,101000.0,11000.0,12.222222222222221
+3,3,176.0,"Metro Manila, Makati, San Lorenzo",215000,195000.0,20000.0,9.30232558139535
+3,2,148.0,"Metro Manila, Makati, San Lorenzo",180000,183000.0,3000.0,1.6666666666666667
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,146.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,78800.0,8800.0,12.571428571428573
+3,1,79.5,"Metro Manila, Mandaluyong, Highway Hills",50000,55600.0,5600.0,11.200000000000001
+3,3,187.0,"Metro Manila, Makati, San Lorenzo",200000,181000.0,19000.0,9.5
+3,3,231.0,"Metro Manila, Taguig, BGC",280000,224000.0,56000.0,20.0
+4,5,177.0,"Metro Manila, Makati, La Paz",80000,140000.0,60000.0,75.0
+3,3,119.0,"Metro Manila, Taguig, BGC",125000,121488.0,3512.0,2.8096
+1,1,80.0,"Metro Manila, Makati, San Lorenzo",85000,78750.0,6250.0,7.352941176470589
+2,2,120.0,"Metro Manila, Makati, Rockwell",120000,129000.0,9000.0,7.5
+2,1,48.0,"Metro Manila, Mandaluyong, Buayang Bato",35000,35000.0,0.0,0.0
+3,3,75.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,60000.0,10000.0,20.0
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,69000.0,1000.0,1.4285714285714286
+2,2,262.3,"Metro Manila, Taguig, BGC",160000,265000.0,105000.0,65.625
+2,2,138.0,"Metro Manila, Makati, San Lorenzo",145000,138000.0,7000.0,4.827586206896552
+2,2,111.0,"Metro Manila, Makati, Bel-Air",60000,65000.0,5000.0,8.333333333333332
+3,3,130.0,"Metro Manila, Makati, San Lorenzo",170000,162000.0,8000.0,4.705882352941177
+1,1,42.33,"Metro Manila, Pasig, San Antonio",25000,29800.0,4800.0,19.2
+1,1,49.0,"Metro Manila, Makati, San Lorenzo",33000,50400.0,17400.0,52.72727272727272
+1,1,60.0,"Metro Manila, Taguig, BGC",55000,56600.0,1600.0,2.909090909090909
+2,2,60.0,"Metro Manila, Taguig, BGC",60000,57000.0,3000.0,5.0
+2,2,136.0,"Metro Manila, Makati, San Lorenzo",160000,152000.0,8000.0,5.0
+3,2,100.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,74000.0,4000.0,5.714285714285714
+3,3,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,112000.0,18000.0,13.846153846153847
+2,2,89.0,"Metro Manila, Makati, Guadalupe Viejo",120000,124000.0,4000.0,3.3333333333333335
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",68000,87600.0,19600.0,28.823529411764703
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,169000.0,9000.0,5.625
+3,3,186.0,"Metro Manila, Makati, San Lorenzo",225000,205000.0,20000.0,8.88888888888889
+2,2,87.0,"Metro Manila, Taguig, BGC",95000,92200.0,2800.0,2.9473684210526314
+2,2,90.0,"Metro Manila, Taguig, BGC",65000,105000.0,40000.0,61.53846153846154
+3,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,104000.0,19000.0,22.35294117647059
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",100000,96450.0,3550.0,3.55
+2,3,113.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",100000,122000.0,22000.0,22.0
+1,1,68.0,"Metro Manila, Taguig, BGC",75000,83900.0,8900.0,11.866666666666667
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,140400.0,20400.0,17.0
+1,1,37.0,"Metro Manila, Taguig, BGC",35000,43000.0,8000.0,22.857142857142858
+3,4,299.0,"Metro Manila, Taguig, BGC",250000,234000.0,16000.0,6.4
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,66999.8,1999.800000000003,3.076615384615389
+2,2,120.0,"Metro Manila, Makati, San Lorenzo",170000,147000.0,23000.0,13.529411764705882
+2,2,109.0,"Metro Manila, Makati, San Lorenzo",130000,128000.0,2000.0,1.5384615384615385
+2,3,93.5,"Metro Manila, Taguig, BGC",89000,122000.0,33000.0,37.07865168539326
+3,3,200.0,"Metro Manila, Makati, San Lorenzo",255000,210000.0,45000.0,17.647058823529413
+3,4,177.0,"Metro Manila, Pasig, San Antonio",125000,157000.0,32000.0,25.6
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,175600.0,2400.0,1.348314606741573
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",90000,96450.0,6450.0,7.166666666666667
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",100000,96450.0,3550.0,3.55
+1,1,60.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,57000.0,3000.0,5.0
+2,2,115.0,"Metro Manila, Makati, Bel-Air",80000,66000.0,14000.0,17.5
+1,1,30.0,"Metro Manila, Mandaluyong, Hulo",19000,23600.0,4600.0,24.210526315789473
+1,1,32.0,"Metro Manila, Mandaluyong, Addition Hills",40000,19000.0,21000.0,52.5
+1,1,70.0,"Metro Manila, Makati, San Lorenzo",85000,105000.0,20000.0,23.52941176470588
+3,3,193.0,"Metro Manila, Makati, Guadalupe Viejo",250000,184000.0,66000.0,26.400000000000002
+1,1,45.0,"Metro Manila, Taguig, BGC",40000,44000.0,4000.0,10.0
+1,1,64.0,"Metro Manila, Makati, Urdaneta",85000,62900.0,22100.0,26.0
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",90000,93000.0,3000.0,3.3333333333333335
+1,1,36.0,"Metro Manila, Pasig, San Antonio",65000,57200.0,7800.0,12.0
+2,2,119.0,"Metro Manila, Mandaluyong, Addition Hills",120000,92000.0,28000.0,23.333333333333332
+1,1,120.0,"Metro Manila, Makati, San Lorenzo",130000,136000.0,6000.0,4.615384615384616
+1,1,66.0,"Metro Manila, Makati, San Lorenzo",85000,91000.0,6000.0,7.0588235294117645
+1,1,27.0,"Metro Manila, Mandaluyong, Hulo",25000,25000.0,0.0,0.0
+3,3,187.0,"Metro Manila, Makati, San Lorenzo",175000,181000.0,6000.0,3.428571428571429
+0,0,130.0,"Metro Manila, Makati, San Lorenzo",130000,85000.0,45000.0,34.61538461538461
+1,1,36.0,"Metro Manila, Pasig, San Antonio",29999,57200.0,27201.0,90.67302243408115
+2,2,115.0,"Metro Manila, Makati, San Lorenzo",135000,159000.0,24000.0,17.77777777777778
+1,1,36.5,"Metro Manila, Taguig, BGC",45000,42400.0,2600.0,5.777777777777778
+2,1,54.0,"Metro Manila, Mandaluyong, Barangka Ilaya",26000,42400.0,16400.0,63.07692307692307
+3,2,100.0,"Metro Manila, Taguig, BGC",85000,102000.0,17000.0,20.0
+3,3,207.0,"Metro Manila, Taguig, BGC",220000,266000.0,46000.0,20.909090909090907
+1,1,43.0,"Metro Manila, Taguig, BGC",45000,38000.0,7000.0,15.555555555555555
+3,3,105.0,"Metro Manila, Taguig, BGC",130000,128000.0,2000.0,1.5384615384615385
+2,1,92.0,"Metro Manila, Taguig, BGC",65000,131000.0,66000.0,101.53846153846153
+2,2,102.0,"Metro Manila, Makati, San Lorenzo",100000,150000.0,50000.0,50.0
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",39000,43000.0,4000.0,10.256410256410255
+1,1,28.0,"Metro Manila, Mandaluyong, Buayang Bato",27500,22200.0,5300.0,19.272727272727273
+1,1,64.0,"Metro Manila, Taguig, BGC",75000,73600.0,1400.0,1.866666666666667
+2,2,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,140400.0,19600.0,12.25
+2,2,90.0,"Metro Manila, Makati, Rockwell",95000,115000.0,20000.0,21.052631578947366
+2,2,120.0,"Metro Manila, Makati, San Lorenzo",120000,147000.0,27000.0,22.5
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,2,85.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,102000.0,22000.0,27.500000000000004
+2,1,74.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,55000.0,20000.0,26.666666666666668
+2,2,135.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,140000.0,20000.0,12.5
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",95000,87600.0,7400.0,7.7894736842105265
+2,0,137.0,"Metro Manila, Makati, San Lorenzo",140000,118000.0,22000.0,15.714285714285714
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,25.8,"Metro Manila, Makati, San Antonio",25000,24600.0,400.0,1.6
+3,3,198.0,"Metro Manila, Makati, San Lorenzo",250000,206000.0,44000.0,17.599999999999998
+0,0,78.0,"Metro Manila, Taguig, BGC",90000,46200.0,43800.0,48.66666666666667
+3,2,113.0,"Metro Manila, Taguig, BGC",105000,110000.0,5000.0,4.761904761904762
+3,3,182.0,"Metro Manila, Makati, San Lorenzo",180000,189000.0,9000.0,5.0
+3,3,305.0,"Metro Manila, Taguig, BGC",270000,251000.0,19000.0,7.037037037037037
+3,3,219.0,"Metro Manila, Makati, San Lorenzo",120000,237000.0,117000.0,97.5
+3,0,185.0,"Metro Manila, Makati, Bel-Air",80000,230000.0,150000.0,187.5
+3,2,126.0,"Metro Manila, Taguig, BGC",160000,142000.0,18000.0,11.25
+3,4,129.08,"Metro Manila, Taguig, BGC",95000,85000.0,10000.0,10.526315789473683
+1,1,68.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,70000.0,5000.0,6.666666666666667
+2,2,108.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",95000,96000.0,1000.0,1.0526315789473684
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,2,201.0,"Metro Manila, Makati, San Lorenzo",200000,185000.0,15000.0,7.5
+1,1,71.8,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,37600.0,22400.0,37.333333333333336
+1,1,27.0,"Metro Manila, Mandaluyong, Addition Hills",18000,18400.0,400.0,2.2222222222222223
+1,1,40.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",30000,34000.0,4000.0,13.333333333333334
+0,1,22.82,"Metro Manila, Makati, Bel-Air",12560,40000.0,27440.0,218.47133757961785
+1,1,125.0,"Metro Manila, Makati, San Lorenzo",150000,146000.0,4000.0,2.666666666666667
+1,1,52.0,"Metro Manila, Makati, Bel-Air",50000,52000.0,2000.0,4.0
+2,1,56.0,"Metro Manila, Mandaluyong, Malamig",31000,32400.0,1400.0,4.516129032258064
+2,3,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,142000.0,18000.0,11.25
+2,2,138.0,"Metro Manila, Makati, San Lorenzo",170000,138000.0,32000.0,18.823529411764707
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,69000.0,4000.0,6.153846153846154
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,112.0,"Metro Manila, Makati, San Lorenzo",140000,142000.0,2000.0,1.4285714285714286
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,186.5,"Metro Manila, Makati, Bel-Air",123200,108640.0,14560.0,11.818181818181818
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,158.0,"Metro Manila, Makati, San Lorenzo",170000,195000.0,25000.0,14.705882352941178
+3,3,200.0,"Metro Manila, Pasig, San Antonio",85000,177000.0,92000.0,108.23529411764706
+2,2,110.0,"Metro Manila, Taguig, BGC",120000,117000.0,3000.0,2.5
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,87600.0,2600.0,3.058823529411765
+3,3,298.0,"Metro Manila, Taguig, BGC",260000,260000.0,0.0,0.0
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,69000.0,9000.0,15.0
+2,1,50.35,"Metro Manila, Mandaluyong, Barangka Ilaya",60000,40200.0,19800.0,33.0
+3,3,160.0,"Metro Manila, Makati, San Lorenzo",120000,197000.0,77000.0,64.16666666666667
+2,2,98.0,"Metro Manila, Taguig, BGC",170000,136000.0,34000.0,20.0
+1,1,35.55,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",23000,26320.0,3320.0,14.43478260869565
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,2,76.0,"Metro Manila, Makati, San Lorenzo",95000,104000.0,9000.0,9.473684210526317
+1,1,57.0,"Metro Manila, Mandaluyong, Addition Hills",60000,52000.0,8000.0,13.333333333333334
+2,2,155.0,"Metro Manila, Makati, Bel-Air",85000,78000.0,7000.0,8.235294117647058
+2,2,137.0,"Metro Manila, Taguig, BGC",160000,205000.0,45000.0,28.125
+1,1,47.0,"Metro Manila, Taguig, BGC",40000,43000.0,3000.0,7.5
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,43000.0,3000.0,7.5
+2,2,92.0,"Metro Manila, Makati, San Lorenzo",120000,92000.0,28000.0,23.333333333333332
+2,2,116.0,"Metro Manila, Makati, San Lorenzo",175000,159000.0,16000.0,9.142857142857142
+3,4,140.0,"Metro Manila, Makati, San Lorenzo",180000,187000.0,7000.0,3.888888888888889
+2,2,160.0,"Metro Manila, Taguig, BGC",160000,163400.0,3400.0,2.125
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,175600.0,2400.0,1.348314606741573
+2,1,50.32,"Metro Manila, Mandaluyong, Barangka Ilaya",60000,40200.0,19800.0,33.0
+1,1,57.0,"Metro Manila, Makati, San Lorenzo",80000,86000.0,6000.0,7.5
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",43000,47900.0,4900.0,11.395348837209303
+1,1,36.0,"Metro Manila, Makati, San Lorenzo",35000,33000.0,2000.0,5.714285714285714
+1,1,60.0,"Metro Manila, Taguig, BGC",70000,56600.0,13400.0,19.142857142857142
+2,2,87.0,"Metro Manila, Taguig, BGC",95000,92200.0,2800.0,2.9473684210526314
+2,2,79.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,74000.0,4000.0,5.714285714285714
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",49500,47900.0,1600.0,3.2323232323232323
+1,1,35.85,"Metro Manila, Mandaluyong, Highway Hills",25000,28000.0,3000.0,12.0
+2,2,84.0,"Metro Manila, Mandaluyong, Addition Hills",50000,67600.0,17600.0,35.199999999999996
+3,3,290.0,"Metro Manila, Taguig, BGC",500000,328000.0,172000.0,34.4
+1,1,45.0,"Metro Manila, Makati, Bel-Air",35000,37000.0,2000.0,5.714285714285714
+2,1,110.0,"Metro Manila, Taguig, BGC",110000,150000.0,40000.0,36.36363636363637
+2,2,150.0,"Metro Manila, Makati, Bel-Air",90000,127000.0,37000.0,41.11111111111111
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",90000,93000.0,3000.0,3.3333333333333335
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",108000,152000.0,44000.0,40.74074074074074
+0,1,30.0,"Metro Manila, Makati, Bel-Air",25000,40000.0,15000.0,60.0
+1,1,57.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,57000.0,13000.0,18.571428571428573
+3,4,290.0,"Metro Manila, Taguig, BGC",210000,328300.0,118300.0,56.333333333333336
+2,1,50.32,"Metro Manila, Mandaluyong, Barangka Ilaya",60000,40200.0,19800.0,33.0
+2,1,50.0,"Metro Manila, Mandaluyong, Hulo",29000,30600.0,1600.0,5.517241379310345
+1,1,80.0,"Metro Manila, Makati, Rockwell",80000,79200.0,800.0,1.0
+2,2,70.0,"Metro Manila, Taguig, BGC",65000,72000.0,7000.0,10.76923076923077
+3,3,129.0,"Metro Manila, Taguig, BGC",150000,111000.0,39000.0,26.0
+3,2,128.0,"Metro Manila, Taguig, BGC",160000,142000.0,18000.0,11.25
+2,2,74.0,"Metro Manila, Mandaluyong, Addition Hills",32000,37200.0,5200.0,16.25
+1,1,86.0,"Metro Manila, Taguig, BGC",115000,104000.0,11000.0,9.565217391304348
+2,2,150.0,"Metro Manila, Makati, San Lorenzo",166000,137000.0,29000.0,17.46987951807229
+1,1,61.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,57000.0,2000.0,3.6363636363636362
+1,1,29.0,"Metro Manila, Mandaluyong, Malamig",22500,24000.0,1500.0,6.666666666666667
+1,1,59.0,"Metro Manila, Taguig, BGC",70000,68000.0,2000.0,2.857142857142857
+0,1,20.0,"Metro Manila, Mandaluyong, Barangka Ilaya",35000,33800.0,1200.0,3.428571428571429
+3,2,141.0,"Metro Manila, Makati, San Lorenzo",190000,174000.0,16000.0,8.421052631578947
+3,3,182.0,"Metro Manila, Makati, San Lorenzo",200000,189000.0,11000.0,5.5
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,175600.0,110600.0,170.15384615384613
+1,2,72.0,"Metro Manila, Makati, San Lorenzo",80000,102000.0,22000.0,27.500000000000004
+3,2,128.0,"Metro Manila, Pasig, San Antonio",90000,118000.0,28000.0,31.11111111111111
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",27000,26600.0,400.0,1.4814814814814816
+3,3,237.0,"Metro Manila, Makati, Bel-Air",195000,213840.0,18840.0,9.661538461538461
+1,1,71.0,"Metro Manila, Makati, San Lorenzo",90000,101000.0,11000.0,12.222222222222221
+1,1,76.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",76000,85400.0,9400.0,12.368421052631579
+3,2,303.0,"Metro Manila, Taguig, BGC",280000,210000.0,70000.0,25.0
+3,2,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,130000.0,40000.0,23.52941176470588
+2,2,132.0,"Metro Manila, Makati, San Lorenzo",145000,121100.0,23900.0,16.482758620689655
+2,2,154.0,"Metro Manila, Makati, San Lorenzo",150000,146000.0,4000.0,2.666666666666667
+1,1,77.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",100000,93000.0,7000.0,7.000000000000001
+1,1,46.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",40000,43000.0,3000.0,7.5
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",190000,169000.0,21000.0,11.052631578947368
+2,1,56.5,"Metro Manila, Mandaluyong, Buayang Bato",32000,33400.0,1400.0,4.375
+2,2,56.0,"Metro Manila, Mandaluyong, Malamig",33000,32000.0,1000.0,3.0303030303030303
+3,3,287.25,"Metro Manila, Makati, Bel-Air",120000,154031.4,34031.399999999994,28.359499999999993
+3,3,192.0,"Metro Manila, Makati, San Lorenzo",210000,261800.0,51800.0,24.666666666666668
+2,0,74.0,"Metro Manila, Taguig, BGC",75000,113000.0,38000.0,50.66666666666667
+2,2,31.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,88.0,"Metro Manila, Taguig, BGC",100000,92200.0,7800.0,7.8
+2,2,70.0,"Metro Manila, Taguig, BGC",55000,72000.0,17000.0,30.909090909090907
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,66999.8,8000.199999999997,10.66693333333333
+2,2,77.0,"Metro Manila, Makati, San Lorenzo",55000,77000.0,22000.0,40.0
+2,2,96.0,"Metro Manila, Taguig, BGC",130000,122000.0,8000.0,6.153846153846154
+2,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,115600.0,44400.0,27.750000000000004
+2,2,134.0,"Metro Manila, Makati, San Lorenzo",160000,166000.0,6000.0,3.75
+1,1,29.5,"Metro Manila, Makati, San Antonio",30000,25400.0,4600.0,15.333333333333332
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",160000,144152.8,15847.200000000012,9.904500000000008
+1,1,42.56,"Metro Manila, Makati, Valenzuela",42000,28600.0,13400.0,31.9047619047619
+3,3,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,112000.0,18000.0,13.846153846153847
+0,0,105.0,"Metro Manila, Taguig, BGC",100000,41600.0,58400.0,58.4
+1,2,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,74000.0,4000.0,5.714285714285714
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,38.5,"Metro Manila, Mandaluyong, Barangka Ilaya",35000,30600.0,4400.0,12.571428571428573
+1,1,55.0,"Metro Manila, Mandaluyong, Addition Hills",30000,52000.0,22000.0,73.33333333333333
+2,3,60.0,"Metro Manila, Pasig, San Antonio",55000,70000.0,15000.0,27.27272727272727
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",35000,26600.0,8400.0,24.0
+2,2,129.0,"Metro Manila, Taguig, BGC",170000,164000.0,6000.0,3.5294117647058822
+2,2,50.0,"Metro Manila, Mandaluyong, Hulo",45000,38600.0,6400.0,14.222222222222221
+2,0,52.34,"Metro Manila, Makati, San Antonio",55000,134000.0,79000.0,143.63636363636363
+2,2,108.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,96000.0,21000.0,28.000000000000004
+2,3,58.0,"Metro Manila, Mandaluyong, Highway Hills",28000,112800.0,84800.0,302.85714285714283
+2,2,83.0,"Metro Manila, Taguig, BGC",85000,99000.0,14000.0,16.470588235294116
+2,2,80.0,"Metro Manila, Pasig, San Antonio",60000,68600.0,8600.0,14.333333333333334
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,160000.0,45000.0,39.130434782608695
+3,3,228.0,"Metro Manila, Makati, Magallanes",150000,228000.0,78000.0,52.0
+1,1,23.0,"Metro Manila, Makati, San Antonio",16000,24400.0,8400.0,52.5
+3,2,80.0,"Metro Manila, Mandaluyong, Barangka Itaas",25000,64600.0,39600.0,158.4
+2,1,56.5,"Metro Manila, Mandaluyong, Highway Hills",27500,31900.0,4400.0,16.0
+2,3,160.0,"Metro Manila, Makati, Bel-Air",150000,72000.0,78000.0,52.0
+3,2,119.0,"Metro Manila, Mandaluyong, Barangka Ilaya",90000,73000.0,17000.0,18.88888888888889
+2,2,110.0,"Metro Manila, Makati, San Lorenzo",120000,127000.0,7000.0,5.833333333333333
+3,3,141.0,"Metro Manila, Taguig, BGC",110000,156000.0,46000.0,41.81818181818181
+1,1,38.5,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",20000,40000.0,20000.0,100.0
+3,3,186.0,"Metro Manila, Makati, San Lorenzo",280000,205000.0,75000.0,26.785714285714285
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,3,107.0,"Metro Manila, Makati, San Lorenzo",125000,107000.0,18000.0,14.399999999999999
+1,1,27.01,"Metro Manila, Mandaluyong, Hulo",17000,23600.0,6600.0,38.82352941176471
+2,2,105.0,"Metro Manila, Taguig, BGC",100000,120000.0,20000.0,20.0
+0,1,28.0,"Metro Manila, Pasig, San Antonio",55000,42100.0,12900.0,23.454545454545457
+5,5,500.0,"Metro Manila, Taguig, BGC",750000,406000.0,344000.0,45.86666666666667
+1,1,61.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,57000.0,2000.0,3.6363636363636362
+2,1,85.0,"Metro Manila, Taguig, BGC",85000,131000.0,46000.0,54.11764705882353
+2,2,117.0,"Metro Manila, Mandaluyong, Highway Hills",120000,131000.0,11000.0,9.166666666666666
+3,3,145.0,"Metro Manila, Taguig, BGC",200000,175000.0,25000.0,12.5
+3,3,212.0,"Metro Manila, Taguig, BGC",350000,230000.0,120000.0,34.285714285714285
+0,1,35.0,"Metro Manila, Makati, Poblacion",20000,22800.0,2800.0,14.000000000000002
+3,3,300.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",200000,206000.0,6000.0,3.0
+1,1,34.0,"Metro Manila, Mandaluyong, Highway Hills",28000,28000.0,0.0,0.0
+1,1,34.0,"Metro Manila, Mandaluyong, Highway Hills",28000,28000.0,0.0,0.0
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,66999.8,13000.199999999997,16.250249999999998
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",27000,26600.0,400.0,1.4814814814814816
+2,1,49.0,"Metro Manila, Makati, Bangkal",40000,109000.0,69000.0,172.5
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",43000,47900.0,4900.0,11.395348837209303
+3,2,103.0,"Metro Manila, Mandaluyong, Hulo",75000,62200.0,12800.0,17.066666666666666
+3,3,159.0,"Metro Manila, Pasig, San Antonio",60000,89000.0,29000.0,48.333333333333336
+3,3,187.0,"Metro Manila, Makati, Bel-Air",135000,108640.0,26360.0,19.52592592592593
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+1,1,49.0,"Metro Manila, Makati, San Lorenzo",33000,50400.0,17400.0,52.72727272727272
+2,2,70.0,"Metro Manila, Taguig, BGC",80000,72000.0,8000.0,10.0
+2,3,185.0,"Metro Manila, Makati, San Lorenzo",200000,166000.0,34000.0,17.0
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",78000,66999.8,11000.199999999997,14.10282051282051
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",190000,175600.0,14400.0,7.578947368421053
+3,2,141.0,"Metro Manila, Makati, San Lorenzo",190000,174000.0,16000.0,8.421052631578947
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,169000.0,1000.0,0.5882352941176471
+2,3,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,142000.0,22000.0,18.333333333333332
+1,1,26.35,"Metro Manila, Makati, Urdaneta",35000,25900.0,9100.0,26.0
+3,3,208.0,"Metro Manila, Taguig, BGC",320000,266000.0,54000.0,16.875
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,87600.0,12600.0,16.8
+1,1,48.0,"Metro Manila, Taguig, BGC",65000,50000.0,15000.0,23.076923076923077
+3,4,303.0,"Metro Manila, Taguig, BGC",250000,242000.0,8000.0,3.2
+2,2,95.0,"Metro Manila, Makati, Bel-Air",78000,93000.0,15000.0,19.230769230769234
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,69000.0,1000.0,1.4285714285714286
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,50.0,"Metro Manila, Mandaluyong, Hulo",35000,38600.0,3600.0,10.285714285714285
+3,4,290.0,"Metro Manila, Taguig, BGC",500000,328300.0,171700.0,34.339999999999996
+3,3,155.0,"Metro Manila, Makati, Bel-Air",100000,107000.0,7000.0,7.000000000000001
+1,1,61.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,57000.0,2000.0,3.6363636363636362
+3,3,197.0,"Metro Manila, Makati, San Lorenzo",220000,206000.0,14000.0,6.363636363636363
+3,3,142.0,"Metro Manila, Mandaluyong, Hulo",90000,103800.0,13800.0,15.333333333333332
+1,1,55.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",38000,56600.0,18600.0,48.94736842105264
+1,1,31.0,"Metro Manila, Mandaluyong, Vergara",20000,20400.0,400.0,2.0
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85400,87600.0,2200.0,2.576112412177986
+2,2,103.0,"Metro Manila, Makati, San Lorenzo",155000,152000.0,3000.0,1.935483870967742
+1,0,80.0,"Metro Manila, Makati, Rockwell",85000,69000.0,16000.0,18.823529411764707
+2,3,131.0,"Metro Manila, Makati, San Lorenzo",90000,113000.0,23000.0,25.555555555555554
+2,3,140.0,"Metro Manila, Makati, San Lorenzo",65000,139000.0,74000.0,113.84615384615384
+3,2,155.0,"Metro Manila, Makati, Bel-Air",95000,148000.0,53000.0,55.78947368421052
+2,3,120.0,"Metro Manila, Mandaluyong, Addition Hills",130000,134000.0,4000.0,3.076923076923077
+3,3,174.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,155000.0,40000.0,34.78260869565217
+1,1,24.1,"Metro Manila, Mandaluyong, Highway Hills",25000,20600.0,4400.0,17.599999999999998
+3,1,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",178000,152000.0,26000.0,14.606741573033707
+3,2,100.0,"Metro Manila, Makati, San Lorenzo",70000,167000.0,97000.0,138.57142857142856
+1,1,70.0,"Metro Manila, Makati, Rockwell",85000,78200.0,6800.0,8.0
+3,3,290.0,"Metro Manila, Taguig, BGC",212500,328000.0,115500.0,54.352941176470594
+3,2,141.0,"Metro Manila, Makati, San Lorenzo",175000,174000.0,1000.0,0.5714285714285714
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",78000,66999.8,11000.199999999997,14.10282051282051
+1,1,66.0,"Metro Manila, Taguig, BGC",80000,85000.0,5000.0,6.25
+1,1,42.0,"Metro Manila, Taguig, BGC",35000,41000.0,6000.0,17.142857142857142
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,290.0,"Metro Manila, Taguig, BGC",240000,328000.0,88000.0,36.666666666666664
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+0,0,12.0,"Metro Manila, Makati, South Cembo",6500,73400.0,66900.0,1029.2307692307693
+1,1,64.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,66999.8,8000.199999999997,10.66693333333333
+2,2,135.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,140000.0,20000.0,12.5
+2,2,143.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",175000,134000.0,41000.0,23.42857142857143
+2,1,52.0,"Metro Manila, Makati, San Antonio",60000,50400.0,9600.0,16.0
+2,2,90.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,88450.0,33450.0,60.81818181818181
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",165000,169000.0,4000.0,2.4242424242424243
+1,1,32.0,"Metro Manila, Mandaluyong, Barangka Ilaya",24000,23600.0,400.0,1.6666666666666667
+2,2,115.0,"Metro Manila, Makati, San Lorenzo",140000,159000.0,19000.0,13.571428571428571
+2,1,230.0,"Metro Manila, Makati, Bel-Air",237000,161000.0,76000.0,32.06751054852321
+2,2,58.0,"Metro Manila, Taguig, BGC",50000,64000.0,14000.0,28.000000000000004
+3,3,162.0,"Metro Manila, Makati, Bel-Air",110000,111000.0,1000.0,0.9090909090909091
+2,2,150.0,"Metro Manila, Makati, San Lorenzo",120000,137000.0,17000.0,14.166666666666666
+3,3,159.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",175000,170000.0,5000.0,2.857142857142857
+2,2,67.0,"Metro Manila, Makati, Bel-Air",50000,93000.0,43000.0,86.0
+2,1,54.21,"Metro Manila, Mandaluyong, Hulo",35000,30600.0,4400.0,12.571428571428573
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",180000,169000.0,11000.0,6.111111111111111
+1,0,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,42500.0,2500.0,5.555555555555555
+1,1,34.0,"Metro Manila, Pasig, San Antonio",22000,26645.6,4645.5999999999985,21.11636363636363
+2,2,111.0,"Metro Manila, Makati, Bel-Air",60000,65000.0,5000.0,8.333333333333332
+2,2,117.0,"Metro Manila, Makati, Guadalupe Viejo",170000,142000.0,28000.0,16.470588235294116
+2,2,98.2,"Metro Manila, Taguig, BGC",110000,136000.0,26000.0,23.636363636363637
+3,4,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",175000,157000.0,18000.0,10.285714285714285
+2,2,102.0,"Metro Manila, Makati, San Lorenzo",185000,150000.0,35000.0,18.91891891891892
+3,3,130.0,"Metro Manila, Makati, San Lorenzo",155000,162000.0,7000.0,4.516129032258064
+2,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,115600.0,44400.0,27.750000000000004
+2,2,134.0,"Metro Manila, Makati, San Lorenzo",125000,166000.0,41000.0,32.800000000000004
+2,2,133.0,"Metro Manila, Makati, San Lorenzo",160000,164000.0,4000.0,2.5
+1,1,72.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",25000,37600.0,12600.0,50.4
+2,2,134.0,"Metro Manila, Makati, San Lorenzo",180000,166000.0,14000.0,7.777777777777778
+3,3,141.0,"Metro Manila, Makati, San Lorenzo",195000,197000.0,2000.0,1.0256410256410255
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,3,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,169000.0,1000.0,0.5882352941176471
+2,2,160.0,"Metro Manila, Makati, Bel-Air",125000,84000.0,41000.0,32.800000000000004
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",128000,160000.0,32000.0,25.0
+2,2,118.0,"Metro Manila, Makati, San Lorenzo",65000,106000.0,41000.0,63.07692307692307
+2,23,76.7,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,127600.0,77600.0,155.20000000000002
+1,1,73.0,"Metro Manila, Makati, San Lorenzo",88000,84000.0,4000.0,4.545454545454546
+1,1,67.0,"Metro Manila, Taguig, BGC",70000,85000.0,15000.0,21.428571428571427
+2,2,88.0,"Metro Manila, Taguig, BGC",135000,92200.0,42800.0,31.703703703703706
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,68.0,"Metro Manila, Makati, San Lorenzo",105000,87000.0,18000.0,17.142857142857142
+1,1,69.0,"Metro Manila, Makati, San Lorenzo",100000,83000.0,17000.0,17.0
+1,1,85.0,"Metro Manila, Taguig, BGC",85000,104000.0,19000.0,22.35294117647059
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",180000,144152.8,35847.20000000001,19.915111111111116
+1,1,30.0,"Metro Manila, Mandaluyong, Highway Hills",27000,26600.0,400.0,1.4814814814814816
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,47900.0,12900.0,36.857142857142854
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",190000,175600.0,14400.0,7.578947368421053
+3,3,178.75,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,107000.0,22000.0,25.882352941176475
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,3,141.0,"Metro Manila, Makati, San Lorenzo",155000,139000.0,16000.0,10.32258064516129
+2,3,159.0,"Metro Manila, Makati, Urdaneta",130000,166000.0,36000.0,27.692307692307693
+1,1,74.0,"Metro Manila, Makati, San Lorenzo",90000,93000.0,3000.0,3.3333333333333335
+3,4,140.0,"Metro Manila, Makati, San Lorenzo",185000,187000.0,2000.0,1.0810810810810811
+2,2,84.5,"Metro Manila, Taguig, BGC",75000,90200.0,15200.0,20.266666666666666
+3,3,290.0,"Metro Manila, Taguig, BGC",230000,328000.0,98000.0,42.608695652173914
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,51.0,"Metro Manila, Pasig, San Antonio",35000,33600.0,1400.0,4.0
+0,1,24.1,"Metro Manila, Pasig, San Antonio",18000,42100.0,24100.0,133.88888888888889
+2,2,120.0,"Metro Manila, Taguig, BGC",180000,165000.0,15000.0,8.333333333333332
+3,0,160.0,"Metro Manila, Makati, Bel-Air",100000,230000.0,130000.0,130.0
+3,5,304.0,"Metro Manila, Makati, Urdaneta",350000,203000.0,147000.0,42.0
+3,3,211.0,"Metro Manila, Makati, San Lorenzo",230000,247000.0,17000.0,7.391304347826087
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",125000,152000.0,27000.0,21.6
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,69000.0,11000.0,13.750000000000002
+2,2,97.0,"Metro Manila, Makati, San Lorenzo",95000,102000.0,7000.0,7.368421052631578
+1,1,24.0,"Metro Manila, Pasig, San Antonio",30000,30900.0,900.0,3.0
+1,1,66.0,"Metro Manila, Makati, San Lorenzo",85000,91000.0,6000.0,7.0588235294117645
+2,2,92.0,"Metro Manila, Taguig, BGC",100000,116000.0,16000.0,16.0
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,152000.0,42000.0,38.18181818181819
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,160000.0,30000.0,23.076923076923077
+2,2,57.8,"Metro Manila, Mandaluyong, Hulo",38000,40000.0,2000.0,5.263157894736842
+2,2,93.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,92450.0,12450.0,15.562500000000002
+1,1,37.0,"Metro Manila, Makati, Bel-Air",45000,31200.0,13800.0,30.666666666666664
+2,2,47.0,"Metro Manila, Taguig, BGC",55500,71000.0,15500.0,27.927927927927925
+2,2,162.0,"Metro Manila, Makati, San Lorenzo",160000,147000.0,13000.0,8.125
+2,2,67.5,"Metro Manila, Mandaluyong, Buayang Bato",40000,43400.0,3400.0,8.5
+1,1,50.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",90000,60400.0,29600.0,32.88888888888889
+3,4,319.0,"Metro Manila, Taguig, BGC",550000,284000.0,266000.0,48.36363636363637
+1,1,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,80400.0,5400.0,7.199999999999999
+3,3,285.0,"Metro Manila, Makati, Urdaneta",160000,199000.0,39000.0,24.375
+0,1,36.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",21000,33400.0,12400.0,59.04761904761905
+3,3,231.7,"Metro Manila, Mandaluyong, Addition Hills",250000,190000.0,60000.0,24.0
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+1,1,40.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",35000,34000.0,1000.0,2.857142857142857
+2,1,69.0,"Metro Manila, Mandaluyong, Addition Hills",55000,34940.0,20060.0,36.472727272727276
+2,2,50.0,"Metro Manila, Mandaluyong, Hulo",31000,38600.0,7600.0,24.516129032258064
+1,1,36.0,"Metro Manila, Pasig, San Antonio",30000,57200.0,27200.0,90.66666666666666
+1,1,67.0,"Metro Manila, Makati, Bel-Air",60000,41000.0,19000.0,31.666666666666664
+1,1,77.15,"Metro Manila, Pasig, San Antonio",52000,50800.0,1200.0,2.307692307692308
+1,1,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,91000.0,19000.0,17.272727272727273
+3,3,290.0,"Metro Manila, Taguig, BGC",242000,328000.0,86000.0,35.53719008264463
+2,1,119.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",125000,129000.0,4000.0,3.2
+2,1,50.32,"Metro Manila, Mandaluyong, Barangka Ilaya",31000,40200.0,9200.0,29.677419354838708
+3,3,165.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,175600.0,110600.0,170.15384615384613
+0,1,27.0,"Metro Manila, Makati, Bel-Air",26000,40000.0,14000.0,53.84615384615385
+2,2,130.0,"Metro Manila, Makati, San Lorenzo",150000,123000.0,27000.0,18.0
+3,3,196.0,"Metro Manila, Makati, San Lorenzo",190000,206000.0,16000.0,8.421052631578947
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",75000,87600.0,12600.0,16.8
+2,3,141.0,"Metro Manila, Makati, San Lorenzo",155000,139000.0,16000.0,10.32258064516129
+1,2,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,74000.0,41000.0,35.65217391304348
+3,3,136.0,"Metro Manila, Taguig, BGC",120000,142000.0,22000.0,18.333333333333332
+2,1,96.0,"Metro Manila, Taguig, BGC",180000,144000.0,36000.0,20.0
+1,1,60.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,57000.0,3000.0,5.0
+1,1,71.0,"Metro Manila, Makati, Rockwell",80000,78200.0,1800.0,2.25
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,152.0,"Metro Manila, Makati, San Lorenzo",65000,149000.0,84000.0,129.23076923076923
+1,1,35.0,"Metro Manila, Taguig, BGC",35000,35800.0,800.0,2.2857142857142856
+2,2,140.0,"Metro Manila, Makati, San Lorenzo",140000,125000.0,15000.0,10.714285714285714
+2,1,262.3,"Metro Manila, Taguig, BGC",160000,161000.0,1000.0,0.625
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",70000,69000.0,1000.0,1.4285714285714286
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",200000,152000.0,48000.0,24.0
+1,1,45.0,"Metro Manila, Mandaluyong, Highway Hills",25000,28200.0,3200.0,12.8
+1,1,46.0,"Metro Manila, Taguig, BGC",40000,42000.0,2000.0,5.0
+3,2,146.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,116000.0,56000.0,93.33333333333333
+3,4,235.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",250000,231460.0,18540.0,7.416
+4,4,375.0,"Metro Manila, Pasig, San Antonio",125000,313920.0,188920.0,151.136
+3,4,170.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,157000.0,13000.0,7.647058823529412
+3,4,188.0,"Metro Manila, Taguig, BGC",350000,173000.0,177000.0,50.57142857142857
+1,1,42.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",38000,26800.0,11200.0,29.47368421052631
+2,2,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+2,2,78.84,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,77000.0,8000.0,9.411764705882353
+1,1,42.0,"Metro Manila, Mandaluyong, Malamig",28000,23800.0,4200.0,15.0
+1,1,65.0,"Metro Manila, Taguig, BGC",95000,91000.0,4000.0,4.2105263157894735
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",65000,69000.0,4000.0,6.153846153846154
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,97.0,"Metro Manila, Taguig, BGC",100000,117000.0,17000.0,17.0
+1,1,28.0,"Metro Manila, Mandaluyong, Hulo",25000,22200.0,2800.0,11.200000000000001
+3,2,90.0,"Metro Manila, Taguig, BGC",85000,100000.0,15000.0,17.647058823529413
+2,2,87.0,"Metro Manila, Taguig, BGC",95000,92200.0,2800.0,2.9473684210526314
+2,2,125.0,"Metro Manila, Taguig, BGC",135000,166000.0,31000.0,22.962962962962962
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+3,2,122.0,"Metro Manila, Mandaluyong, Barangka Ilaya",70000,73000.0,3000.0,4.285714285714286
+3,3,160.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",148000,170000.0,22000.0,14.864864864864865
+2,3,113.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",100000,122000.0,22000.0,22.0
+2,3,118.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,127000.0,33000.0,20.625
+1,1,30.0,"Metro Manila, Mandaluyong, Hulo",25000,23600.0,1400.0,5.6000000000000005
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,135.0,"Metro Manila, Makati, San Lorenzo",155000,154000.0,1000.0,0.6451612903225806
+1,1,71.0,"Metro Manila, Makati, San Lorenzo",110000,101000.0,9000.0,8.181818181818182
+2,2,231.63,"Metro Manila, Makati, Bel-Air",252000,149200.0,102800.0,40.79365079365079
+2,2,137.0,"Metro Manila, Taguig, BGC",160000,205000.0,45000.0,28.125
+1,2,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,102000.0,8000.0,7.2727272727272725
+3,3,100.1,"Metro Manila, Pasig, San Antonio",60000,60000.0,0.0,0.0
+1,1,49.0,"Metro Manila, Makati, San Lorenzo",33000,50400.0,17400.0,52.72727272727272
+3,3,157.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",195000,171000.0,24000.0,12.307692307692308
+0,1,31.0,"Metro Manila, Makati, Guadalupe Viejo",40000,40000.0,0.0,0.0
+2,3,144.0,"Metro Manila, Pasig, San Antonio",80000,177000.0,97000.0,121.24999999999999
+2,2,130.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+2,2,116.0,"Metro Manila, Taguig, BGC",175000,148000.0,27000.0,15.428571428571427
+3,3,118.0,"Metro Manila, Taguig, BGC",85000,122976.0,37976.0,44.677647058823524
+2,2,115.0,"Metro Manila, Makati, San Lorenzo",150000,159000.0,9000.0,6.0
+2,2,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,152000.0,8000.0,5.0
+3,3,150.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",50000,84400.0,34400.0,68.8
+2,3,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,135000.0,25000.0,15.625
+3,3,220.0,"Metro Manila, Taguig, BGC",250000,230000.0,20000.0,8.0
+1,1,52.0,"Metro Manila, Pasig, San Antonio",30000,33600.0,3600.0,12.0
+2,2,120.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",130000,115600.0,14400.0,11.076923076923077
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",142000,144152.8,2152.7999999999884,1.5160563380281609
+1,1,62.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,76000.0,4000.0,5.0
+1,1,39.0,"Metro Manila, Taguig, BGC",45000,44000.0,1000.0,2.2222222222222223
+1,0,90.0,"Metro Manila, Makati, San Lorenzo",160000,85000.0,75000.0,46.875
+1,1,70.0,"Metro Manila, Makati, San Lorenzo",90000,105000.0,15000.0,16.666666666666664
+1,1,79.0,"Metro Manila, Makati, San Lorenzo",100000,78750.0,21250.0,21.25
+1,1,84.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",88000,86600.0,1400.0,1.5909090909090908
+3,3,133.0,"Metro Manila, Taguig, BGC",220000,150000.0,70000.0,31.818181818181817
+2,2,92.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",110000,96450.0,13550.0,12.318181818181818
+2,3,178.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",170000,170000.0,0.0,0.0
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",98000,87600.0,10400.0,10.612244897959183
+1,1,45.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",45000,47900.0,2900.0,6.444444444444445
+3,3,291.57,"Metro Manila, Makati, Bel-Air",181000,154031.4,26968.600000000006,14.899779005524866
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",55000,69000.0,14000.0,25.454545454545453
+3,3,141.0,"Metro Manila, Makati, San Lorenzo",170000,197000.0,27000.0,15.88235294117647
+2,2,112.0,"Metro Manila, Taguig, BGC",130000,119000.0,11000.0,8.461538461538462
+1,1,38.0,"Metro Manila, Mandaluyong, Highway Hills",45000,27000.0,18000.0,40.0
+1,1,68.0,"Metro Manila, Makati, San Lorenzo",95000,87000.0,8000.0,8.421052631578947
+2,2,127.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",102000,160000.0,58000.0,56.86274509803921
+2,0,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",115000,134800.0,19800.0,17.217391304347824
+2,1,82.0,"Metro Manila, Taguig, BGC",125000,110000.0,15000.0,12.0
+3,3,219.0,"Metro Manila, Pasig, San Antonio",110000,210000.0,100000.0,90.9090909090909
+1,1,22.0,"Metro Manila, Makati, San Lorenzo",30000,30000.0,0.0,0.0
+1,1,66.0,"Metro Manila, Makati, San Lorenzo",85000,91000.0,6000.0,7.0588235294117645
+2,1,108.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",118000,107400.0,10600.0,8.983050847457626
+2,2,125.0,"Metro Manila, Makati, Urdaneta",155000,117000.0,38000.0,24.516129032258064
+3,3,198.0,"Metro Manila, Makati, San Lorenzo",190000,206000.0,16000.0,8.421052631578947
+1,1,44.0,"Metro Manila, Makati, Bel-Air",45000,37000.0,8000.0,17.77777777777778
+2,2,118.0,"Metro Manila, Makati, San Lorenzo",110000,106000.0,4000.0,3.6363636363636362
+2,1,117.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,129000.0,31000.0,19.375
+2,3,125.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",120000,142000.0,22000.0,18.333333333333332
+1,1,65.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,69000.0,9000.0,15.0
+1,1,80.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",85000,87600.0,2600.0,3.058823529411765
+2,2,98.0,"Metro Manila, Makati, Rockwell",120000,125000.0,5000.0,4.166666666666666
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,1,48.0,"Metro Manila, Makati, Forbes Park North",40000,62200.0,22200.0,55.50000000000001
+1,2,85.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,102000.0,22000.0,27.500000000000004
+1,1,42.34,"Metro Manila, Taguig, BGC",100000,38000.0,62000.0,62.0
+2,2,110.0,"Metro Manila, Taguig, BGC",120000,117000.0,3000.0,2.5
+1,1,24.1,"Metro Manila, Mandaluyong, Highway Hills",25000,20600.0,4400.0,17.599999999999998
+3,3,220.0,"Metro Manila, Makati, San Lorenzo",260000,249000.0,11000.0,4.230769230769231
+2,1,50.0,"Metro Manila, Mandaluyong, Hulo",30000,30600.0,600.0,2.0
+1,1,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",52000,80400.0,28400.0,54.61538461538461
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+1,2,86.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",90000,102000.0,12000.0,13.333333333333334
+2,2,123.0,"Metro Manila, Makati, San Lorenzo",150000,144152.8,5847.200000000012,3.898133333333341
+2,2,98.0,"Metro Manila, Makati, Rockwell",115000,125000.0,10000.0,8.695652173913043
+1,1,62.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",60000,76000.0,16000.0,26.666666666666668
+2,3,170.0,"Metro Manila, Makati, Bel-Air",130000,110500.0,19500.0,15.0
+3,3,97.54,"Metro Manila, Taguig, BGC",85000,116000.0,31000.0,36.470588235294116
+2,2,100.0,"Metro Manila, Makati, Poblacion",90000,112000.0,22000.0,24.444444444444443
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",128000,160000.0,32000.0,25.0
+2,2,106.0,"Metro Manila, Taguig, BGC",115000,109000.0,6000.0,5.217391304347826
+2,0,48.0,"Metro Manila, Mandaluyong, Highway Hills",30000,30500.0,500.0,1.6666666666666667
+2,2,135.0,"Metro Manila, Makati, San Lorenzo",165000,154000.0,11000.0,6.666666666666667
+1,1,81.0,"Metro Manila, Makati, San Lorenzo",100000,95750.0,4250.0,4.25
+1,1,25.0,"Metro Manila, Mandaluyong, Hulo",18000,21900.0,3900.0,21.666666666666668
+2,2,126.0,"Metro Manila, Makati, San Lorenzo",155000,140000.0,15000.0,9.67741935483871
+1,1,37.2,"Metro Manila, Makati, Bel-Air",40000,31200.0,8800.0,22.0
+2,2,114.0,"Metro Manila, Makati, Rockwell",130000,122000.0,8000.0,6.153846153846154
+3,3,187.0,"Metro Manila, Makati, San Lorenzo",170000,181000.0,11000.0,6.470588235294119
+1,1,75.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",95000,85400.0,9600.0,10.105263157894736
+2,2,78.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",80000,79000.0,1000.0,1.25
+2,2,131.0,"Metro Manila, Mandaluyong, Wack-Wack Greenhills",160000,160000.0,0.0,0.0
+4,3,328.0,"Metro Manila, Taguig, BGC",450000,313920.0,136080.0,30.240000000000002

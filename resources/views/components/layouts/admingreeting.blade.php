@@ -1,4 +1,4 @@
-<div class="relative w-full h-32 bg-gradient-to-br from-blue-950 via-blue-900 via-blue-800 via-blue-600 via-blue-800 to-blue-950 rounded-2xl shadow-xl overflow-hidden">
+<div class="relative w-full h-32 bg-gradient-to-br from-blue-950 via-blue-600 to-blue-950 rounded-2xl shadow-xl overflow-hidden">
     <!-- Glowing orb effect -->
     <div class="absolute -top-20 -right-20 w-full h-64 bg-blue-500 rounded-full opacity-30 blur-3xl"></div>
 
