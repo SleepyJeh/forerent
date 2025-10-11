@@ -79,15 +79,15 @@
                     </button>
                     <ul id="properties-dropdown" class="py-2 space-y-2 hidden">
                         <li>
-                            <a href="#"
+                            <a href="/condotel"
                                 class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg pl-11 group hover:bg-[#DFE8FC] hover:text-[#070642] text-gray-900-override">Condotel</a>
                         </li>
                         <li>
-                            <a href="#"
+                            <a href="/apartment"
                                 class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg pl-11 group hover:bg-[#DFE8FC] hover:text-[#070642] text-gray-900-override">Apartment</a>
                         </li>
                         <li>
-                            <a href="#"
+                            <a href="/dorm"
                                 class="flex items-center w-full p-2 text-gray-900 transition duration-75 rounded-lg pl-11 group hover:bg-[#DFE8FC] hover:text-[#070642] text-gray-900-override">Dorm</a>
                         </li>
                     </ul>

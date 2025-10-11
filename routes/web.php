@@ -27,6 +27,9 @@ Route::get('/contact', function () {
 Route::get('/revenue', function () {
     return view('admin/revenue');
 })->name('revenue');
+Route::get('/apartment', function () {
+    return view('admin/property');
+})->name('apartment');
 
 Route::view('dashboard', 'dashboard')
     ->middleware(['auth', 'verified'])
