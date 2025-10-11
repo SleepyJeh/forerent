@@ -17,25 +17,25 @@
             <div class=" flex flex-row gap-2 w-full">
                 <div class=" flex-1">
                     <livewire:Card1
-                    title="Total Income"
-                    value="₱ 120,000"
-                    subtitle="4% higher from last month" />
+                        title="Total Income"
+                        value="₱ 120,000"
+                        subtitle="4% higher from last month" />
                 </div>
                 <div class=" flex-1">
                     <livewire:Card1
-                    title="Total Expenses"
-                    value="₱ 120,000"
-                    subtitle="4% higher from last month" />
+                        title="Total Expenses"
+                        value="₱ 120,000"
+                        subtitle="4% higher from last month" />
                 </div>
                 <div class=" flex-1">
                     <livewire:Card1
-                    title="Net Operating Income"
-                    value="₱ 120,000"
-                    subtitle="4% higher from last month" />
+                        title="Net Operating Income"
+                        value="₱ 120,000"
+                        subtitle="4% higher from last month" />
                 </div>
             </div>
             <div>
-                
+                <!-- display chart here -->
             </div>
         </div>
     </section>
