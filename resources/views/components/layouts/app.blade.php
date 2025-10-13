@@ -20,7 +20,7 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
         @livewireStyles
     </head>
-    <body class=" min-h-dvh">
+    <body class=" min-h-dvh open-sans-300">
         @yield('content')
 
         @livewireScripts
