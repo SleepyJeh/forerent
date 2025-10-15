@@ -19,6 +19,9 @@ Route::get('/about', function () {
 Route::get('/property', function () {
     return view('admin/property');
 })->name('property');
+Route::get('/addunit', function () {
+    return view('admin/addunit');
+})->name('addunit');
 
 Route::get('/contact', function () {
     return view('/contact');
