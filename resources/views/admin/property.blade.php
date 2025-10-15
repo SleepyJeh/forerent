@@ -68,7 +68,7 @@
                     </div>
                 </div>
                 <div>
-                    <!-- Switch to foreach once data is ready
+                    <!-- Switch to foreach once data is ready -->
                 </div>
             </div>
         </div>

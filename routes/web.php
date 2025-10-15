@@ -26,10 +26,10 @@ Route::get('/revenue', function () {
 Route::get('/apartment', function () {
     return view('admin/property');
 })->name('apartment');
+Route::get('/dashboard', function () {
+    return view('admin/dashboard');
+})->name('dashboard');
 
-Route::view('dashboard', 'dashboard')
-    ->middleware(['auth', 'verified'])
-    ->name('dashboard');
 
 Route::middleware(['auth'])->group(function () {
     Route::redirect('settings', 'settings/profile');
