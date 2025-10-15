@@ -2,132 +2,180 @@
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="dark">
     <head>
         @include('partials.head')
+ 
     </head>
     <body class="min-h-screen bg-white dark:bg-zinc-800">
-        <flux:sidebar sticky stashable class="border-e border-zinc-200 bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900">
+        <flux:sidebar sticky stashable class="border-e border-zinc-200 sidebar-bg-white dark:border-zinc-700">
             <flux:sidebar.toggle class="lg:hidden" icon="x-mark" />
 
-            <a href="{{ route('dashboard') }}" class="me-5 flex items-center space-x-2 rtl:space-x-reverse" wire:navigate>
+            <a href="{{ route('dashboard') }}" class="me-5 flex items-center justify-center space-x-2 rtl:space-x-reverse mb-5" wire:navigate>
                 <x-app-logo />
             </a>
 
             <flux:navlist variant="outline">
-                <flux:navlist.group :heading="__('Platform')" class="grid">
-                    <flux:navlist.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')" wire:navigate>{{ __('Dashboard') }}</flux:navlist.item>
+                <flux:navlist.group class="grid space-y-4">
+                    <!-- Dashboard -->
+                    <flux:navlist.item
+                        :href="route('dashboard')"
+                        :current="request()->routeIs('dashboard')"
+                        class="sidebar-item {{ request()->routeIs('dashboard') ? 'active' : '' }}"
+                        wire:navigate>
+                        <svg class="sidebar-icon sidebar-svg-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 31 32">
+                            <rect x="0.015625" y="0.275391" width="14.3854" height="10.2358" rx="2.21314" />
+                            <rect x="16.6133" y="21.0234" width="14.3854" height="10.2358" rx="2.21314" />
+                            <rect x="16.6133" width="14.3854" height="19.3649" rx="2.21314" />
+                            <rect x="0.015625" y="12.1719" width="14.3854" height="19.3649" rx="2.21314" />
+                        </svg>
+                        <span class="flex-1 ms-6">{{ __('Dashboard') }}</span>
+                    </flux:navlist.item>
+
+                    <!-- Properties (with dropdown) -->
+                    <div class="properties-container">
+                        <button type="button" class="sidebar-item properties-toggle w-full" data-collapse-toggle="properties-dropdown">
+                            <svg class="sidebar-icon shrink-0 w-7 h-7" width="20" height="24" viewBox="0 0 20 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0.976562 4.10037L7.3146 0.238281V23.4108H0.976562V4.10037Z" fill="currentColor"/>
+                                <path d="M12.9531 3.74927L7.67143 0.238281V23.4108H12.9531V3.74927Z" fill="currentColor"/>
+                                <path d="M19.4648 15.4232L13.3029 12V23.4107H19.4648V15.4232Z" fill="currentColor"/>
+                                <path d="M1.85938 5.98341L3.70797 4.93945V6.62585L1.85938 7.5895V5.98341Z" fill="#F4F7FC"/>
+                                <path d="M4.41406 4.61818L6.26266 3.57422V5.26061L4.41406 6.22427V4.61818Z" fill="#F4F7FC"/>
+                                <path d="M1.85938 10.3486L3.70797 9.30469V10.9911L1.85938 11.9547V10.3486Z" fill="#F4F7FC"/>
+                                <path d="M4.41406 8.98341L6.26266 7.93945V9.62585L4.41406 10.5895V8.98341Z" fill="#F4F7FC"/>
+                                <path d="M1.85938 14.7158L3.70797 13.6719V15.3583L1.85938 16.3219V14.7158Z" fill="#F4F7FC"/>
+                                <path d="M4.41406 13.3506L6.26266 12.3066V13.993L4.41406 14.9567V13.3506Z" fill="#F4F7FC"/>
+                                <path d="M1.85938 19.0811L3.70797 18.0371V19.7235L1.85938 20.6872V19.0811Z" fill="#F4F7FC"/>
+                                <path d="M4.41406 17.7158L6.26266 16.6719V18.3583L4.41406 19.3219V17.7158Z" fill="#F4F7FC"/>
+                                <path d="M18.5859 17.2178L16.7373 16.1738V17.8602L18.5859 18.8239V17.2178Z" fill="#F4F7FC"/>
+                                <path d="M16.0312 15.8526L14.1827 14.8086V16.495L16.0312 17.4586V15.8526Z" fill="#F4F7FC"/>
+                                <path d="M18.5859 20.5537L16.7373 19.5098V21.1962L18.5859 22.1598V20.5537Z" fill="#F4F7FC"/>
+                                <path d="M16.0312 19.1885L14.1827 18.1445V19.8309L16.0312 20.7946V19.1885Z" fill="#F4F7FC"/>
+                            </svg>
+                            <span class="flex-1 ms-4 text-left rtl:text-right whitespace-nowrap uppercase">Properties</span>
+                            <svg class="sidebar-dropdown-arrow" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4" />
+                            </svg>
+                        </button>
+                        <ul id="properties-dropdown" class="sidebar-submenu">
+                            <li>
+                                <a href="#" class="sidebar-submenu-item uppercase">Condotels</a>
+                            </li>
+                            <li>
+                                <a href="#" class="sidebar-submenu-item uppercase">Apartment</a>
+                            </li>
+                            <li>
+                                <a href="#" class="sidebar-submenu-item uppercase">Dorm</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tenants -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon sidebar-svg-icon" viewBox="0 0 37 28" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="11.752" cy="6.43315" rx="5.68947" ry="6.24565" />
+                            <ellipse cx="26.3855" cy="6.30271" rx="4.90117" ry="5.33006" />
+                            <path d="M0.168971 20.1665C0.571939 18.0838 0.825634 16.6916 2.3625 15.1634C3.24283 14.2881 3.71097 13.7865 4.76168 13.1033C5.81239 12.4201 7.74351 11.6645 7.74351 11.6645C7.74351 11.6645 10.1617 13.1633 11.8221 13.2014C13.5813 13.2418 15.7979 11.6318 15.7979 11.6318C15.7979 11.6318 19.6817 12.9132 21.2474 14.8037C22.6654 16.5159 22.995 17.9567 23.3724 20.1665C23.6781 21.9562 23.3724 24.8098 23.3724 24.8098C23.3724 24.8098 22.6862 25.8081 20.939 26.314C18.5607 27.0027 12.8161 27.2623 12.8161 27.2623C12.8161 27.2623 5.18301 27.3132 1.91694 26.0524C0.380592 25.4594 0.168971 24.8098 0.168971 24.8098C0.168971 24.8098 -0.176057 21.9497 0.168971 20.1665Z" />
+                            <path d="M19.6016 12.4499C19.6016 12.4499 20.5427 11.76 21.1782 11.4362C21.847 11.0954 22.9261 10.7822 22.9261 10.7822C22.9261 10.7822 24.8684 12.0671 26.285 12.0902C27.7637 12.1143 29.8152 10.7822 29.8152 10.7822C29.8152 10.7822 32.9652 11.8434 34.3051 13.3328C35.6204 14.7949 35.982 16.0412 36.3615 17.9762C36.6889 19.6456 36.3615 22.3252 36.3615 22.3252C36.3615 22.3252 35.4664 23.0115 34.6478 23.3062C32.8313 23.9602 31.5271 23.9102 29.6438 24.091C27.5529 24.2918 24.2628 24.2545 24.2628 24.2545C24.2628 24.2545 24.7181 19.9961 23.7144 17.5511C22.7537 15.2108 19.6016 12.4499 19.6016 12.4499Z" />
+                        </svg>
+                        <span class="flex-1 ms-5 whitespace-nowrap uppercase">Tenants</span>
+                    </flux:navlist.item>
+
+                    <!-- Payments -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon payment-icon-exception" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 38" width="24" height="38">
+                            <path d="M0.015625 0.262695H23.1005V37.455L19.253 36.1725L15.4056 37.455L11.5581 36.1725L7.71059 37.455L3.86311 36.1725L0.015625 37.455V0.262695Z" />
+                            <line x1="2.57812" y1="7.78356" x2="19.8918" y2="7.78356" stroke="#F4F7FC" stroke-width="1.28249" />
+                            <line x1="2.57812" y1="14.1966" x2="19.8918" y2="14.1966" stroke="#F4F7FC" stroke-width="1.28249" />
+                            <line x1="2.57812" y1="20.6097" x2="19.8918" y2="20.6097" stroke="#F4F7FC" stroke-width="1.28249" />
+                            <line x1="7.70703" y1="27.0209" x2="19.2495" y2="27.0209" stroke="#F4F7FC" stroke-width="1.28249" />
+                        </svg>
+                        <span class="flex-1 ms-5 whitespace-nowrap uppercase">Payment</span>
+                    </flux:navlist.item>
+
+                    <!-- Revenue -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon revenue-icon-exception" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 33 34" width="33" height="34">
+                            <path d="M30.0965 0.889618C30.2041 0.58043 30.0449 0.241588 29.7411 0.132794C29.4372 0.0239996 29.1036 0.186451 28.9961 0.495638L29.5463 0.692628L30.0965 0.889618ZM18.7014 16.1539L18.3225 15.7031L18.7014 16.1539ZM1.01562 26.1514C1.15723 26.7268 1.15742 26.7268 1.15765 26.7267C1.15777 26.7267 1.15803 26.7266 1.15827 26.7266C1.15875 26.7265 1.15936 26.7263 1.16011 26.7261C1.16161 26.7257 1.16363 26.7252 1.16619 26.7245C1.1713 26.7232 1.17853 26.7213 1.18783 26.7188C1.20645 26.7139 1.23338 26.7066 1.26838 26.6969C1.33838 26.6776 1.44063 26.6486 1.57301 26.6092C1.83778 26.5304 2.22316 26.4098 2.71224 26.241C3.69029 25.9036 5.08374 25.3733 6.75707 24.5989C10.1028 23.0504 14.5735 20.5231 19.0802 16.6046L18.7014 16.1539L18.3225 15.7031C13.9162 19.5344 9.54402 22.0058 6.27515 23.5187C4.64117 24.2749 3.28438 24.7909 2.33902 25.1171C1.86639 25.2802 1.49677 25.3957 1.24696 25.4701C1.12206 25.5073 1.02713 25.5342 0.964263 25.5515C0.932833 25.5602 0.909422 25.5665 0.894293 25.5706C0.886729 25.5726 0.881236 25.574 0.877846 25.5749C0.876151 25.5753 0.874982 25.5756 0.874343 25.5758C0.874023 25.5759 0.873836 25.5759 0.873782 25.576C0.873755 25.576 0.873815 25.5759 0.873801 25.5759C0.873894 25.5759 0.87402 25.5759 1.01562 26.1514ZM18.7014 16.1539L19.0802 16.6046C23.0614 13.143 25.8117 9.22009 27.5662 6.16691C28.444 4.63922 29.0744 3.32605 29.4862 2.3923C29.6922 1.92533 29.8436 1.55294 29.9441 1.29571C29.9943 1.16709 30.0319 1.06723 30.0571 0.998696C30.0697 0.964429 30.0793 0.937993 30.0858 0.919707C30.0891 0.910564 30.0916 0.903459 30.0934 0.89843C30.0943 0.895916 30.095 0.893921 30.0955 0.892451C30.0958 0.891716 30.096 0.891112 30.0961 0.890639C30.0962 0.890403 30.0963 0.890148 30.0964 0.890029C30.0964 0.889807 30.0965 0.889618 29.5463 0.692628C28.9961 0.495638 28.9961 0.495515 28.9961 0.495424C28.9961 0.495438 28.9962 0.49538 28.9961 0.495407C28.9961 0.495461 28.9961 0.495646 28.9959 0.495962C28.9957 0.496593 28.9953 0.497745 28.9947 0.499413C28.9936 0.50275 28.9916 0.508153 28.989 0.51558C28.9837 0.530435 28.9754 0.55339 28.964 0.584127C28.9414 0.645601 28.9066 0.738187 28.8593 0.859336C28.7646 1.10165 28.6198 1.45811 28.4212 1.90833C28.024 2.80897 27.4124 4.08362 26.5585 5.56956C24.8495 8.54365 22.1774 12.3513 18.3225 15.7031L18.7014 16.1539Z" />
+                            <path d="M24.8477 3.18262L29.5853 0.691509" stroke="currentColor" stroke-width="1.1772" stroke-linecap="round" />
+                            <path d="M30.9468 5.94987L29.5841 0.691044" stroke="currentColor" stroke-width="1.1772" stroke-linecap="round" />
+                            <rect x="1.60422" y="28.738" width="2.90413" height="3.53256" fill="currentColor" stroke="currentColor" stroke-width="1.1772" />
+                            <rect x="9.96751" y="26.1013" width="2.90413" height="6.6724" fill="currentColor" stroke="currentColor" stroke-width="1.1772" />
+                            <rect x="18.3308" y="20.8269" width="2.90413" height="11.3822" fill="currentColor" stroke="currentColor" stroke-width="1.1772" />
+                            <rect x="26.6902" y="11.5945" width="2.90413" height="20.8017" fill="currentColor" stroke="currentColor" stroke-width="1.1772" />
+                        </svg>
+                        <span class="flex-1 ms-5 whitespace-nowrap uppercase">Revenue</span>
+                    </flux:navlist.item>
+
+                    <!-- Maintenance -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon maintenance-icon-exception" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 37 33" width="37" height="33">
+                            <path d="M19.6467 10.5947L23.1725 14.0311L5.62379 31.2913C5.62379 31.2913 3.26587 34.3742 0.815925 31.877C-0.984761 30.0417 0.815925 27.933 0.815925 27.933L19.6467 10.5947Z" />
+                            <path d="M17.3692 0.871047C17.3692 0.871047 20.394 -1.2517 26.1435 3.175C30.9113 6.84584 30.9113 9.96972 30.9113 9.96972H33.2752L35.9195 12.4299C35.9195 12.4299 36.1198 12.6236 36.1198 13.0937C36.1198 13.4453 35.9195 13.6014 35.9195 13.6014L30.8312 18.5607C30.8312 18.5607 30.7533 18.678 30.3905 18.678C29.9898 18.678 29.9097 18.5998 29.9097 18.5998L27.1051 15.9444V13.7576H24.9416L20.0536 9.07157C20.0536 9.07157 19.8272 8.83485 19.8132 8.60297C19.7992 8.37109 20.0536 8.05626 20.0536 8.05626L22.2973 5.90851C22.2973 5.90851 21.3868 4.12964 20.4142 3.33133C18.8917 2.08173 17.3692 1.613 17.3692 1.613C17.3692 1.613 17.2891 1.61313 17.2891 1.22263C17.2891 0.871047 17.3692 0.871047 17.3692 0.871047Z" />
+                        </svg>
+                        <span class="flex-1 ms-5 uppercase">Maintenance</span>
+                    </flux:navlist.item>
+
+                    <!-- Messages -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon sidebar-svg-icon message-icon-exception" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1.00238 1.51932C1.79892 0.683673 3.44577 0.870338 3.44577 0.870338H21.5833C21.5833 0.870338 22.5074 0.870338 23.3375 1.81291C24.0423 2.61321 24.0423 3.48173 24.0423 3.48173V15.7197C24.0423 15.7197 24.0097 16.8232 23.3531 17.574C22.664 18.362 21.5833 18.362 21.5833 18.362H7.83134C7.83134 18.362 7.39279 18.362 6.60965 18.6711C5.93327 18.938 5.12169 19.8145 5.12169 19.8145L0.015625 24.0638V3.48173C0.015625 3.48173 0.015625 2.55453 1.00238 1.51932Z" fill="#7A8388" />
+                            <path d="M7.72266 19.2896H22.6336C22.6336 19.2896 23.1818 19.2896 24.2782 18.0843C25.2481 17.0181 25.171 16.2146 25.171 16.2146V8.25684H29.212C29.212 8.25684 29.9168 8.25684 30.8566 9.21486C31.6448 10.0184 31.624 10.5437 31.624 10.5437V27.5719V31.3731L26.33 26.722C26.33 26.722 26.0168 26.3821 25.5469 26.0885C25.1086 25.8146 24.5288 25.8412 24.5288 25.8412H10.2757C10.2757 25.8412 9.44556 25.8412 8.67808 25.1459C7.84928 24.395 7.72266 23.7552 7.72266 23.7552V19.2896Z" fill="#7A8388" />
+                            <rect x="4.77734" y="6.37109" width="14.5037" height="1.11255" rx="0.556273" fill="#F4F7FC" />
+                            <rect x="4.77734" y="11.8721" width="14.5037" height="1.11255" rx="0.556273" fill="#F4F7FC" />
+                        </svg>
+                        <span class="flex-1 ms-5 whitespace-nowrap uppercase">Messages</span>
+                    </flux:navlist.item>
+
+                    <!-- Divider -->
+                    <div class="sidebar-divider"></div>
+
+                    <!-- Section Label -->
+                    <p class="sidebar-section-label">Others</p>
+
+                    <!-- Settings -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon sidebar-svg-icon" viewBox="0 0 39 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32.7236 18.769C32.7236 26.1927 26.6084 32.2108 19.0649 32.2108C11.5214 32.2108 5.40625 26.1927 5.40625 18.769C5.40625 11.3453 11.5214 5.32715 19.0649 5.32715C26.6084 5.32715 32.7236 11.3453 32.7236 18.769ZM12.8394 18.769C12.8394 22.1527 15.6267 24.8957 19.0649 24.8957C22.5031 24.8957 25.2904 22.1527 25.2904 18.769C25.2904 15.3853 22.5031 12.6423 19.0649 12.6423C15.6267 12.6423 12.8394 15.3853 12.8394 18.769Z" fill="#7A8388" />
+                            <path d="M13.5 2.97331C13.5 1.3312 14.8312 0 16.4733 0H21.6353C23.2774 0 24.6086 1.3312 24.6086 2.97331V9.58067H13.5V2.97331Z" fill="#7A8388" />
+                            <path d="M13.5 34.5853C13.5 36.2274 14.8312 37.5586 16.4733 37.5586H21.6353C23.2774 37.5586 24.6086 36.2274 24.6086 34.5853V27.9779H13.5V34.5853Z" fill="#7A8388" />
+                            <path d="M2.59059 15.6908C1.16848 14.8697 0.681223 13.0513 1.50228 11.6291L4.08328 7.15872C4.90434 5.73661 6.72279 5.24935 8.1449 6.07041L13.867 9.37409L8.31273 18.9944L2.59059 15.6908Z" fill="#7A8388" />
+                            <path d="M35.6164 15.6908C37.0386 14.8697 37.5258 13.0513 36.7048 11.6291L34.1238 7.15872C33.3027 5.73661 31.4842 5.24935 30.0621 6.07041L24.34 9.37409L29.8943 18.9944L35.6164 15.6908Z" fill="#7A8388" />
+                            <path d="M8.14528 31.5075C6.72316 32.3285 4.90471 31.8413 4.08366 30.4192L1.50266 25.9488C0.681602 24.5266 1.16885 22.7082 2.59096 21.8871L8.31311 18.5835L13.8674 28.2038L8.14528 31.5075Z" fill="#7A8388" />
+                            <path d="M30.1008 31.5075C31.5229 32.3285 33.3414 31.8413 34.1624 30.4192L36.7434 25.9488C37.5645 24.5266 37.0772 22.7082 35.6551 21.8871L29.933 18.5835L24.3787 28.2038L30.1008 31.5075Z" fill="#7A8388" />
+                        </svg>
+                        <span class="flex-1 ms-5 whitespace-nowrap uppercase">Settings</span>
+                    </flux:navlist.item>
+
+                    <!-- Log Out -->
+                    <flux:navlist.item href="#" class="sidebar-item">
+                        <svg class="sidebar-icon shrink-0 w-6 h-6" width="24" height="23" viewBox="0 0 24 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0.742188 3.66903C0.742188 3.66903 0.742514 2.96625 1.74517 1.74993C2.64043 0.663891 3.8775 0.667972 3.8775 0.667972H13.2518C13.2518 0.667972 14.6146 0.657594 15.5263 1.74993C16.3634 2.75295 16.3634 3.78749 16.3634 3.78749V6.14095C16.3634 6.14095 16.3634 6.72536 15.5263 6.72536C14.5154 6.72536 14.6023 6.14095 14.6023 6.14095V3.73221C14.6023 3.73221 14.6023 3.26625 13.9152 2.70553C13.4991 2.36594 12.8096 2.36594 12.8096 2.36594H4.1934C4.1934 2.36594 3.59636 2.3528 3.12723 2.81614C2.48754 3.44794 2.48754 4.00072 2.48754 4.00072V19.4877C2.48754 19.4877 2.48754 20.1986 3.00877 20.5934C3.6437 21.0743 4.1934 20.9962 4.1934 20.9962H12.9912C12.9912 20.9962 13.6292 20.9877 14.1278 20.475C14.6886 19.8985 14.6497 19.4877 14.6497 19.4877V17.2843C14.6497 17.2843 14.6479 16.6368 15.502 16.6368C16.3634 16.6368 16.3634 17.2843 16.3634 17.2843V19.4877C16.3634 19.4877 16.3634 20.6961 15.3447 21.7464C14.4407 22.6783 13.2281 22.6783 13.2281 22.6783H4.09073C4.09073 22.6783 2.74233 22.6336 1.74517 21.7543C0.742188 20.8699 0.742188 19.4403 0.742188 19.4403V3.66903Z" fill="currentColor"/>
+                            <path d="M9.94156 10.8484H20.4689L19 9.46631C19 9.46631 18.4629 8.8006 19.1027 8.27379C19.6871 7.79252 20.2241 8.2264 20.2241 8.2264L22.3959 10.3982C22.3959 10.3982 23.0909 11.0458 23.0909 11.7092C23.0909 12.5068 22.4275 13.0044 22.4275 13.0044L20.2241 15.2236C20.2241 15.2236 19.7266 15.7694 19.0316 15.1051C18.5656 14.6597 19.0316 14.0232 19.0316 14.0232L20.4136 12.6411H9.94156C9.94156 12.6411 9.21311 12.5621 9.23079 11.7092C9.24762 10.9984 9.94156 10.8484 9.94156 10.8484Z" fill="currentColor"/>
+                        </svg>
+                        <span class="flex-1 ms-5 whitespace-nowrap uppercase">Log Out</span>
+                    </flux:navlist.item>
                 </flux:navlist.group>
             </flux:navlist>
-
-            <flux:spacer />
-
-            <flux:navlist variant="outline">
-                <flux:navlist.item icon="folder-git-2" href="https://github.com/laravel/livewire-starter-kit" target="_blank">
-                {{ __('Repository') }}
-                </flux:navlist.item>
-
-                <flux:navlist.item icon="book-open-text" href="https://laravel.com/docs/starter-kits#livewire" target="_blank">
-                {{ __('Documentation') }}
-                </flux:navlist.item>
-            </flux:navlist>
-
-            <!-- Desktop User Menu -->
-            <flux:dropdown class="hidden lg:block" position="bottom" align="start">
-                <flux:profile
-                    :name="auth()->user()->name"
-                    :initials="auth()->user()->initials()"
-                    icon:trailing="chevrons-up-down"
-                    data-test="sidebar-menu-button"
-                />
-
-                <flux:menu class="w-[220px]">
-                    <flux:menu.radio.group>
-                        <div class="p-0 text-sm font-normal">
-                            <div class="flex items-center gap-2 px-1 py-1.5 text-start text-sm">
-                                <span class="relative flex h-8 w-8 shrink-0 overflow-hidden rounded-lg">
-                                    <span
-                                        class="flex h-full w-full items-center justify-center rounded-lg bg-neutral-200 text-black dark:bg-neutral-700 dark:text-white"
-                                    >
-                                        {{ auth()->user()->initials() }}
-                                    </span>
-                                </span>
-
-                                <div class="grid flex-1 text-start text-sm leading-tight">
-                                    <span class="truncate font-semibold">{{ auth()->user()->name }}</span>
-                                    <span class="truncate text-xs">{{ auth()->user()->email }}</span>
-                                </div>
-                            </div>
-                        </div>
-                    </flux:menu.radio.group>
-
-                    <flux:menu.separator />
-
-                    <flux:menu.radio.group>
-                        <flux:menu.item :href="route('profile.edit')" icon="cog" wire:navigate>{{ __('Settings') }}</flux:menu.item>
-                    </flux:menu.radio.group>
-
-                    <flux:menu.separator />
-
-                    <form method="POST" action="{{ route('logout') }}" class="w-full">
-                        @csrf
-                        <flux:menu.item as="button" type="submit" icon="arrow-right-start-on-rectangle" class="w-full" data-test="logout-button">
-                            {{ __('Log Out') }}
-                        </flux:menu.item>
-                    </form>
-                </flux:menu>
-            </flux:dropdown>
         </flux:sidebar>
 
-        <!-- Mobile User Menu -->
-        <flux:header class="lg:hidden">
-            <flux:sidebar.toggle class="lg:hidden" icon="bars-2" inset="left" />
+        <script>
+            // Dropdown toggle functionality
+            document.addEventListener('DOMContentLoaded', function() {
+                const toggleButtons = document.querySelectorAll('[data-collapse-toggle]');
 
-            <flux:spacer />
+                toggleButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        const targetId = this.getAttribute('data-collapse-toggle');
+                        const target = document.getElementById(targetId);
+                        const arrow = this.querySelector('.sidebar-dropdown-arrow');
 
-            <flux:dropdown position="top" align="end">
-                <flux:profile
-                    :initials="auth()->user()->initials()"
-                    icon-trailing="chevron-down"
-                />
-
-                <flux:menu>
-                    <flux:menu.radio.group>
-                        <div class="p-0 text-sm font-normal">
-                            <div class="flex items-center gap-2 px-1 py-1.5 text-start text-sm">
-                                <span class="relative flex h-8 w-8 shrink-0 overflow-hidden rounded-lg">
-                                    <span
-                                        class="flex h-full w-full items-center justify-center rounded-lg bg-neutral-200 text-black dark:bg-neutral-700 dark:text-white"
-                                    >
-                                        {{ auth()->user()->initials() }}
-                                    </span>
-                                </span>
-
-                                <div class="grid flex-1 text-start text-sm leading-tight">
-                                    <span class="truncate font-semibold">{{ auth()->user()->name }}</span>
-                                    <span class="truncate text-xs">{{ auth()->user()->email }}</span>
-                                </div>
-                            </div>
-                        </div>
-                    </flux:menu.radio.group>
-
-                    <flux:menu.separator />
-
-                    <flux:menu.radio.group>
-                        <flux:menu.item :href="route('profile.edit')" icon="cog" wire:navigate>{{ __('Settings') }}</flux:menu.item>
-                    </flux:menu.radio.group>
-
-                    <flux:menu.separator />
-
-                    <form method="POST" action="{{ route('logout') }}" class="w-full">
-                        @csrf
-                        <flux:menu.item as="button" type="submit" icon="arrow-right-start-on-rectangle" class="w-full" data-test="logout-button">
-                            {{ __('Log Out') }}
-                        </flux:menu.item>
-                    </form>
-                </flux:menu>
-            </flux:dropdown>
-        </flux:header>
-
-        {{ $slot }}
-
-        @fluxScripts
+                        if (target) {
+                            target.classList.toggle('hidden');
+                            if (arrow) {
+                                arrow.classList.toggle('rotate-180');
+                            }
+                        }
+                    });
+                });
+            });
+        </script>
     </body>
 </html>
