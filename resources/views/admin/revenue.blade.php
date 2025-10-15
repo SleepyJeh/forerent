@@ -23,9 +23,16 @@
                 </div>
                 <div class=" flex-1">
                     <livewire:Card1
+<<<<<<< HEAD
+                    bgColor="bg-red-900"
+                    title="Total Expenses"
+                    value="₱ 120,000"
+                    subtitle="4% higher from last month" />
+=======
                         title="Total Expenses"
                         value="₱ 120,000"
                         subtitle="4% higher from last month" />
+>>>>>>> 8841e49e0510e642e4989bfe31c8a855a81a5a5e
                 </div>
                 <div class=" flex-1">
                     <livewire:Card1
